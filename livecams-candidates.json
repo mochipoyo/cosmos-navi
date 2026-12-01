@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "meta": {
-  "updatedAt": "2026-11-30T14:00:27.453Z",
+  "updatedAt": "2026-12-01T21:36:15.937Z",
   "status": "ok",
-  "message": "チャンネル 15 件を確認し、新しい候補 0 件",
+  "message": "チャンネル 15 件を確認し、新しい候補 8 件",
   "searchCalls": 15
  },
  "candidates": [
@@ -24,16 +24,6 @@
    "channelTitle": "Ozolio Live",
    "firstSeenAt": "2026-10-17T13:29:04.587Z",
    "lastSeenAt": "2026-11-25T13:12:47.863Z",
-   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
-   "dismissed": false
-  },
-  {
-   "videoId": "0rJ4TKsW_Ng",
-   "title": "Marejadas UV || Mejillones || Chile en vivo",
-   "channelId": "UCMfVFofrKT5qV71nG-sDBRg",
-   "channelTitle": "Marejadas UV",
-   "firstSeenAt": "2026-10-17T14:45:04.099Z",
-   "lastSeenAt": "2026-11-01T10:39:34.977Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -133,7 +123,7 @@
    "channelId": "UC5lNakfSdpqXCW214H5sBgQ",
    "channelTitle": "Ozolio Live",
    "firstSeenAt": "2026-10-21T08:43:40.574Z",
-   "lastSeenAt": "2026-11-25T13:12:47.863Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -143,7 +133,7 @@
    "channelId": "UC5lNakfSdpqXCW214H5sBgQ",
    "channelTitle": "Ozolio Live",
    "firstSeenAt": "2026-10-21T08:43:40.574Z",
-   "lastSeenAt": "2026-11-25T13:12:47.863Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -163,7 +153,7 @@
    "channelId": "UC6AG81pAkf6Lbi_1VC5NmPA",
    "channelTitle": "TBS NEWS DIG Powered by JNN",
    "firstSeenAt": "2026-10-21T08:43:40.574Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -223,7 +213,7 @@
    "channelId": "UC6qrG3W8SMK0jior2olka3g",
    "channelTitle": "EarthCam",
    "firstSeenAt": "2026-10-21T08:43:40.574Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -243,7 +233,7 @@
    "channelId": "UCARB8y6PuoOBjZXJKIG-LDw",
    "channelTitle": "遊桃園 Taoyuan Travel",
    "firstSeenAt": "2026-10-21T08:43:40.574Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -253,7 +243,7 @@
    "channelId": "UCARB8y6PuoOBjZXJKIG-LDw",
    "channelTitle": "遊桃園 Taoyuan Travel",
    "firstSeenAt": "2026-10-21T08:43:40.574Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -263,7 +253,7 @@
    "channelId": "UCARB8y6PuoOBjZXJKIG-LDw",
    "channelTitle": "遊桃園 Taoyuan Travel",
    "firstSeenAt": "2026-10-21T08:43:40.574Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -273,7 +263,7 @@
    "channelId": "UCG1ApxYbWaC9xUxgHCWyR5Q",
    "channelTitle": "RKK NEWS DIG",
    "firstSeenAt": "2026-10-21T08:43:40.574Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -283,7 +273,7 @@
    "channelId": "UCGrZAL2OKyKHj5flMIVU72A",
    "channelTitle": "STV札幌テレビ放送 公式",
    "firstSeenAt": "2026-10-21T08:43:40.574Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -303,7 +293,7 @@
    "channelId": "UCGrZAL2OKyKHj5flMIVU72A",
    "channelTitle": "STV札幌テレビ放送 公式",
    "firstSeenAt": "2026-10-21T08:43:40.574Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -313,7 +303,7 @@
    "channelId": "UCJLjpq7pTJRbP3vtx0LxB9Q",
    "channelTitle": "Taipei Travel Live Cam  台北觀光即時影像 ",
    "firstSeenAt": "2026-10-21T08:43:40.574Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -323,7 +313,7 @@
    "channelId": "UCJLjpq7pTJRbP3vtx0LxB9Q",
    "channelTitle": "Taipei Travel Live Cam  台北觀光即時影像 ",
    "firstSeenAt": "2026-10-21T08:43:40.574Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2503,7 +2493,7 @@
    "channelId": "UC5TM19gnri1482mnGcfUKLw",
    "channelTitle": "ITS akciová společnost",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-11-25T13:12:47.863Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2513,7 +2503,7 @@
    "channelId": "UC5TM19gnri1482mnGcfUKLw",
    "channelTitle": "ITS akciová společnost",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-11-25T13:12:47.863Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2533,7 +2523,7 @@
    "channelId": "UC5lNakfSdpqXCW214H5sBgQ",
    "channelTitle": "Ozolio Live",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-11-25T13:12:47.863Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2543,7 +2533,7 @@
    "channelId": "UC5lNakfSdpqXCW214H5sBgQ",
    "channelTitle": "Ozolio Live",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-11-25T13:12:47.863Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2563,7 +2553,7 @@
    "channelId": "UC5lNakfSdpqXCW214H5sBgQ",
    "channelTitle": "Ozolio Live",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-11-25T13:12:47.863Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2573,7 +2563,7 @@
    "channelId": "UC6AG81pAkf6Lbi_1VC5NmPA",
    "channelTitle": "TBS NEWS DIG Powered by JNN",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2583,7 +2573,7 @@
    "channelId": "UC6AG81pAkf6Lbi_1VC5NmPA",
    "channelTitle": "TBS NEWS DIG Powered by JNN",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2593,7 +2583,7 @@
    "channelId": "UC6qrG3W8SMK0jior2olka3g",
    "channelTitle": "EarthCam",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2603,7 +2593,7 @@
    "channelId": "UC6qrG3W8SMK0jior2olka3g",
    "channelTitle": "EarthCam",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2613,7 +2603,7 @@
    "channelId": "UC6qrG3W8SMK0jior2olka3g",
    "channelTitle": "EarthCam",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2623,7 +2613,7 @@
    "channelId": "UC6qrG3W8SMK0jior2olka3g",
    "channelTitle": "EarthCam",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2633,7 +2623,7 @@
    "channelId": "UC6qrG3W8SMK0jior2olka3g",
    "channelTitle": "EarthCam",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2683,7 +2673,7 @@
    "channelId": "UC6qrG3W8SMK0jior2olka3g",
    "channelTitle": "EarthCam",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2703,7 +2693,7 @@
    "channelId": "UC7f4czw8TuG69HuVt_uXRtQ",
    "channelTitle": "MBC南日本放送",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2713,7 +2703,7 @@
    "channelId": "UC9X6gGKDv2yhMoofoeS7-Gg",
    "channelTitle": "NamibiaCam",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2723,7 +2713,7 @@
    "channelId": "UC9X6gGKDv2yhMoofoeS7-Gg",
    "channelTitle": "NamibiaCam",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2733,7 +2723,7 @@
    "channelId": "UCARB8y6PuoOBjZXJKIG-LDw",
    "channelTitle": "遊桃園 Taoyuan Travel",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2743,7 +2733,7 @@
    "channelId": "UCARB8y6PuoOBjZXJKIG-LDw",
    "channelTitle": "遊桃園 Taoyuan Travel",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2753,7 +2743,7 @@
    "channelId": "UCARB8y6PuoOBjZXJKIG-LDw",
    "channelTitle": "遊桃園 Taoyuan Travel",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2763,7 +2753,7 @@
    "channelId": "UCARB8y6PuoOBjZXJKIG-LDw",
    "channelTitle": "遊桃園 Taoyuan Travel",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2773,7 +2763,7 @@
    "channelId": "UCARB8y6PuoOBjZXJKIG-LDw",
    "channelTitle": "遊桃園 Taoyuan Travel",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2783,7 +2773,7 @@
    "channelId": "UCARB8y6PuoOBjZXJKIG-LDw",
    "channelTitle": "遊桃園 Taoyuan Travel",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2793,7 +2783,7 @@
    "channelId": "UCARB8y6PuoOBjZXJKIG-LDw",
    "channelTitle": "遊桃園 Taoyuan Travel",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2803,7 +2793,7 @@
    "channelId": "UCARB8y6PuoOBjZXJKIG-LDw",
    "channelTitle": "遊桃園 Taoyuan Travel",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2813,7 +2803,7 @@
    "channelId": "UCARB8y6PuoOBjZXJKIG-LDw",
    "channelTitle": "遊桃園 Taoyuan Travel",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2823,7 +2813,7 @@
    "channelId": "UCARB8y6PuoOBjZXJKIG-LDw",
    "channelTitle": "遊桃園 Taoyuan Travel",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2833,7 +2823,7 @@
    "channelId": "UCARB8y6PuoOBjZXJKIG-LDw",
    "channelTitle": "遊桃園 Taoyuan Travel",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2843,7 +2833,7 @@
    "channelId": "UCARB8y6PuoOBjZXJKIG-LDw",
    "channelTitle": "遊桃園 Taoyuan Travel",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2853,7 +2843,7 @@
    "channelId": "UCARB8y6PuoOBjZXJKIG-LDw",
    "channelTitle": "遊桃園 Taoyuan Travel",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2863,7 +2853,7 @@
    "channelId": "UCARB8y6PuoOBjZXJKIG-LDw",
    "channelTitle": "遊桃園 Taoyuan Travel",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2873,7 +2863,7 @@
    "channelId": "UCARB8y6PuoOBjZXJKIG-LDw",
    "channelTitle": "遊桃園 Taoyuan Travel",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2883,7 +2873,7 @@
    "channelId": "UCARB8y6PuoOBjZXJKIG-LDw",
    "channelTitle": "遊桃園 Taoyuan Travel",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2893,7 +2883,7 @@
    "channelId": "UCARB8y6PuoOBjZXJKIG-LDw",
    "channelTitle": "遊桃園 Taoyuan Travel",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2903,7 +2893,7 @@
    "channelId": "UCARB8y6PuoOBjZXJKIG-LDw",
    "channelTitle": "遊桃園 Taoyuan Travel",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2913,7 +2903,7 @@
    "channelId": "UCG1ApxYbWaC9xUxgHCWyR5Q",
    "channelTitle": "RKK NEWS DIG",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2923,7 +2913,7 @@
    "channelId": "UCG1ApxYbWaC9xUxgHCWyR5Q",
    "channelTitle": "RKK NEWS DIG",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2933,7 +2923,7 @@
    "channelId": "UCG1ApxYbWaC9xUxgHCWyR5Q",
    "channelTitle": "RKK NEWS DIG",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2943,7 +2933,7 @@
    "channelId": "UCG1ApxYbWaC9xUxgHCWyR5Q",
    "channelTitle": "RKK NEWS DIG",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2953,7 +2943,7 @@
    "channelId": "UCG1ApxYbWaC9xUxgHCWyR5Q",
    "channelTitle": "RKK NEWS DIG",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2963,7 +2953,7 @@
    "channelId": "UCG1ApxYbWaC9xUxgHCWyR5Q",
    "channelTitle": "RKK NEWS DIG",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2973,7 +2963,7 @@
    "channelId": "UCGrZAL2OKyKHj5flMIVU72A",
    "channelTitle": "STV札幌テレビ放送 公式",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2983,7 +2973,7 @@
    "channelId": "UCGrZAL2OKyKHj5flMIVU72A",
    "channelTitle": "STV札幌テレビ放送 公式",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2993,7 +2983,7 @@
    "channelId": "UCGrZAL2OKyKHj5flMIVU72A",
    "channelTitle": "STV札幌テレビ放送 公式",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -3003,7 +2993,7 @@
    "channelId": "UCJLjpq7pTJRbP3vtx0LxB9Q",
    "channelTitle": "Taipei Travel Live Cam  台北觀光即時影像 ",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -3013,7 +3003,7 @@
    "channelId": "UCJLjpq7pTJRbP3vtx0LxB9Q",
    "channelTitle": "Taipei Travel Live Cam  台北觀光即時影像 ",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -3023,7 +3013,7 @@
    "channelId": "UCJLjpq7pTJRbP3vtx0LxB9Q",
    "channelTitle": "Taipei Travel Live Cam  台北觀光即時影像 ",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -3033,7 +3023,7 @@
    "channelId": "UCJW_nwNBvudCacX7c5hR6aA",
    "channelTitle": "Waikiki Aquarium",
    "firstSeenAt": "2026-10-27T09:10:42.574Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -3228,16 +3218,6 @@
    "dismissed": false
   },
   {
-   "videoId": "JXMoAWI7Zg8",
-   "title": "【LIVE】左側のタイヤ脱落…事故相次ぐ　冬タイヤへの交換に注意！北海道",
-   "channelId": "UCOZv-6MiXqJdLpmYtR431Ow",
-   "channelTitle": "STVニュース北海道",
-   "firstSeenAt": "2026-11-01T10:39:34.977Z",
-   "lastSeenAt": "2026-11-01T10:39:34.977Z",
-   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
-   "dismissed": false
-  },
-  {
    "videoId": "Wvqa1Csp5Vk",
    "title": "【LIVE】ニュースを２４時間配信　どさんこワイドの最新ニュース　ＳＴＶニュース北海道２４",
    "channelId": "UCOZv-6MiXqJdLpmYtR431Ow",
@@ -3383,7 +3363,7 @@
    "channelId": "UC5lNakfSdpqXCW214H5sBgQ",
    "channelTitle": "Ozolio Live",
    "firstSeenAt": "2026-11-05T11:12:41.844Z",
-   "lastSeenAt": "2026-11-25T13:12:47.863Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -3403,7 +3383,7 @@
    "channelId": "UC6qrG3W8SMK0jior2olka3g",
    "channelTitle": "EarthCam",
    "firstSeenAt": "2026-11-05T11:12:41.844Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -3413,7 +3393,7 @@
    "channelId": "UC6qrG3W8SMK0jior2olka3g",
    "channelTitle": "EarthCam",
    "firstSeenAt": "2026-11-05T11:12:41.844Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -3723,7 +3703,7 @@
    "channelId": "UC6qrG3W8SMK0jior2olka3g",
    "channelTitle": "EarthCam",
    "firstSeenAt": "2026-11-10T11:25:15.283Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -3733,7 +3713,7 @@
    "channelId": "UC6qrG3W8SMK0jior2olka3g",
    "channelTitle": "EarthCam",
    "firstSeenAt": "2026-11-10T11:25:15.283Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -3943,7 +3923,7 @@
    "channelId": "UC6qrG3W8SMK0jior2olka3g",
    "channelTitle": "EarthCam",
    "firstSeenAt": "2026-11-15T11:14:52.720Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -3953,7 +3933,7 @@
    "channelId": "UCGrZAL2OKyKHj5flMIVU72A",
    "channelTitle": "STV札幌テレビ放送 公式",
    "firstSeenAt": "2026-11-16T11:46:04.416Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -4233,7 +4213,7 @@
    "channelId": "UC5lNakfSdpqXCW214H5sBgQ",
    "channelTitle": "Ozolio Live",
    "firstSeenAt": "2026-11-20T11:55:36.917Z",
-   "lastSeenAt": "2026-11-25T13:12:47.863Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -4243,7 +4223,7 @@
    "channelId": "UC5lNakfSdpqXCW214H5sBgQ",
    "channelTitle": "Ozolio Live",
    "firstSeenAt": "2026-11-20T11:55:36.917Z",
-   "lastSeenAt": "2026-11-25T13:12:47.863Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -4273,7 +4253,7 @@
    "channelId": "UC6qrG3W8SMK0jior2olka3g",
    "channelTitle": "EarthCam",
    "firstSeenAt": "2026-11-21T11:26:28.736Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -4453,7 +4433,7 @@
    "channelId": "UC5lNakfSdpqXCW214H5sBgQ",
    "channelTitle": "Ozolio Live",
    "firstSeenAt": "2026-11-25T13:12:47.863Z",
-   "lastSeenAt": "2026-11-25T13:12:47.863Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -4473,7 +4453,7 @@
    "channelId": "UC6qrG3W8SMK0jior2olka3g",
    "channelTitle": "EarthCam",
    "firstSeenAt": "2026-11-26T12:53:09.025Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -4483,7 +4463,7 @@
    "channelId": "UC6qrG3W8SMK0jior2olka3g",
    "channelTitle": "EarthCam",
    "firstSeenAt": "2026-11-26T12:53:09.025Z",
-   "lastSeenAt": "2026-11-26T12:53:09.025Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -4596,7 +4576,87 @@
    "lastSeenAt": "2026-11-29T12:13:39.302Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
+  },
+  {
+   "videoId": "NGkc-2iuhCw",
+   "title": "Miami LIVE Cam | MacArthur Causeway, Biscayne Bay &amp; Miami Skyline 24/7",
+   "channelId": "UC5lNakfSdpqXCW214H5sBgQ",
+   "channelTitle": "Ozolio Live",
+   "firstSeenAt": "2026-12-01T21:36:15.937Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
+   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
+   "dismissed": false
+  },
+  {
+   "videoId": "vRq0pgtC0fQ",
+   "title": "【ニュースライブ】朝のニュース（Japan News Digest Live）最新情報など（12月2日）｜TBS NEWS DIG",
+   "channelId": "UC6AG81pAkf6Lbi_1VC5NmPA",
+   "channelTitle": "TBS NEWS DIG Powered by JNN",
+   "firstSeenAt": "2026-12-01T21:36:15.937Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
+   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
+   "dismissed": false
+  },
+  {
+   "videoId": "hWcg3CuCEYA",
+   "title": "EarthCam Live:  Herald Square (New York City)",
+   "channelId": "UC6qrG3W8SMK0jior2olka3g",
+   "channelTitle": "EarthCam",
+   "firstSeenAt": "2026-12-01T21:36:15.937Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
+   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
+   "dismissed": false
+  },
+  {
+   "videoId": "3P3238M9rtA",
+   "title": "EarthCam Live: Giraffe Cam Barn - Greenville, SC",
+   "channelId": "UC6qrG3W8SMK0jior2olka3g",
+   "channelTitle": "EarthCam",
+   "firstSeenAt": "2026-12-01T21:36:15.937Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
+   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
+   "dismissed": false
+  },
+  {
+   "videoId": "-Y7U1t8iTgk",
+   "title": "EarthCam Live:  Wildwoods Cam (Wildwood, NJ)",
+   "channelId": "UC6qrG3W8SMK0jior2olka3g",
+   "channelTitle": "EarthCam",
+   "firstSeenAt": "2026-12-01T21:36:15.937Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
+   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
+   "dismissed": false
+  },
+  {
+   "videoId": "JOMP7iuVvRk",
+   "title": "EarthCam Live:  Giraffe Paddock  Cam - Greenville, SC",
+   "channelId": "UC6qrG3W8SMK0jior2olka3g",
+   "channelTitle": "EarthCam",
+   "firstSeenAt": "2026-12-01T21:36:15.937Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
+   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
+   "dismissed": false
+  },
+  {
+   "videoId": "PJnUsRA4HLQ",
+   "title": "EarthCam Live:  Port of Los Angeles - San Pedro (Los Angeles, CA)",
+   "channelId": "UC6qrG3W8SMK0jior2olka3g",
+   "channelTitle": "EarthCam",
+   "firstSeenAt": "2026-12-01T21:36:15.937Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
+   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
+   "dismissed": false
+  },
+  {
+   "videoId": "BcvEo7ML2L4",
+   "title": "EarthCam Live:  Anglins Pier (Lauderdale-By-The-Sea, FL)",
+   "channelId": "UC6qrG3W8SMK0jior2olka3g",
+   "channelTitle": "EarthCam",
+   "firstSeenAt": "2026-12-01T21:36:15.937Z",
+   "lastSeenAt": "2026-12-01T21:36:15.937Z",
+   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
+   "dismissed": false
   }
  ],
- "channelCursor": 12
+ "channelCursor": 27
 }
