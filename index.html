@@ -566,6 +566,41 @@ html.boot-live #intro,html.boot-live #app>header.top,html.boot-live #scaleSub,ht
 .elpKind.k-timelapse{background:#c9a6ff;color:#14081f}
 .elpMeta .es-network_error,.elpMeta .es-embed_blocked{color:#ffb0a0}.elpMeta .es-still_time_unknown,.elpMeta .es-unverified{color:#ffd58a}.elpMeta .es-timelapse{color:#d9c2ff}#elRoot.phone .elTourM{display:inline-block;border-color:rgba(240,194,126,.45);color:#f6d9a6}
 @media (pointer:coarse){.campick{width:min(320px,calc(100% - 16px));max-height:50vh}.campick .camitem{min-height:44px;display:flex;align-items:center;font-size:14px}.campick .cph .mini{min-height:44px;min-width:44px}}
+/* guided tour: galaxy to solar system */
+#gt{position:absolute;left:50%;bottom:var(--cbh,66px);transform:translateX(-50%);width:min(580px,calc(100% - 32px));max-height:52%;overflow-y:auto;background:var(--panel);border:1px solid var(--star);border-radius:10px;
+  padding:12px 14px;display:flex;flex-direction:column;gap:7px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);z-index:5}
+#gt[hidden]{display:none}
+#gt .gtHead{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
+#gt h2{margin:0;font:800 16px/1.3 var(--f-display);letter-spacing:.06em;color:var(--star)}
+#gt .gtSim{font:600 10.5px/1 var(--f-body);color:var(--model);border:1px solid currentColor;border-radius:999px;padding:4px 8px;white-space:nowrap}
+#gt .gtMeta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font:600 11px/1.4 var(--f-mono);color:var(--muted);letter-spacing:.04em}
+#gt .gtDots{display:grid;grid-template-columns:repeat(4,1fr);gap:4px}
+#gt .gtDot{font:600 10.5px/1.2 var(--f-body);color:var(--muted);border-top:3px solid var(--line);padding-top:4px;text-align:center}
+#gt .gtDot[data-st="done"]{border-color:var(--star);color:var(--fg)}
+#gt .gtDot[data-st="now"]{border-color:var(--star);color:var(--star)}
+#gt .gtBar{height:2px;background:var(--line);border-radius:2px;overflow:hidden}
+#gt .gtBar i{display:block;height:100%;width:0;background:var(--star)}
+#gt #gtText{margin:0;font-size:14px;line-height:1.75}
+#gt #gtTags{display:flex;gap:6px;flex-wrap:wrap}
+#gt .gtTag{font:600 10.5px/1 var(--f-body);padding:4px 8px;border-radius:999px;border:1px solid currentColor}
+#gt .gtInfo{display:flex;flex-direction:column;gap:2px}
+#gt #gtDist{font:600 12px/1.4 var(--f-mono);color:var(--fg);font-variant-numeric:tabular-nums}
+#gt .gtNote{font-size:11px;line-height:1.5;color:var(--muted)}
+#gt .gtBtns{display:flex;gap:6px;flex-wrap:wrap}
+#gt .gtBtns[hidden]{display:none}
+#gtMark{position:absolute;left:0;top:0;pointer-events:none;z-index:3;will-change:transform}
+#gtMark[hidden]{display:none}
+#gtMark i{position:absolute;left:-14px;top:-14px;width:28px;height:28px;box-sizing:border-box;border:2px solid var(--star);border-radius:50%;box-shadow:0 0 12px rgba(240,194,126,.45)}
+#gtMark span{position:absolute;left:20px;top:-10px;white-space:nowrap;font:700 12px/1 var(--f-body);color:var(--star);background:rgba(4,6,12,.72);padding:4px 7px;border-radius:5px}
+#gtMark.left span{left:auto;right:20px}
+@media (prefers-reduced-motion:no-preference){#gtMark i{animation:gtPulse 2s ease-in-out infinite}}
+@keyframes gtPulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.25);opacity:.6}}
+#fade.quick{transition:opacity .18s}
+.gtEntry{display:flex;flex-direction:column;gap:3px;text-align:left;width:100%;margin:8px 0 2px;padding:10px 12px;border:1px solid var(--star);border-radius:8px;background:rgba(240,194,126,.07);color:var(--fg);cursor:pointer;font:inherit}
+.gtEntry b{color:var(--star);font-size:14px}.gtEntry span{font-size:12px;color:var(--muted)}
+.gtEntry:hover,.gtEntry:focus-visible{background:rgba(240,194,126,.14)}
+#app.earthlive #gt,#app.earthlive #gtMark,body.photo #gt,body.photo #gtMark{display:none!important}
+@media (max-width:820px){#app.galtour #console,#app.galtour #ladder{display:none!important}#gt{bottom:8px;gap:6px;left:8px;right:8px;width:auto;transform:none;padding:10px 12px;max-height:56%}#gt #gtText{font-size:13px;line-height:1.65}#gt .gtBtns .btn{min-height:44px;flex:1 1 auto}#gt .gtNote{font-size:10.5px;line-height:1.45}#gt .gtDot{font-size:10px}}
 </style>
 </head>
 <body>
@@ -592,6 +627,7 @@ html.boot-live #intro,html.boot-live #app>header.top,html.boot-live #scaleSub,ht
     <div class="sh"><h2>行き先を選ぶ</h2><button class="btn" type="button" data-close>閉じる</button></div>
     <div class="sb">
       <label class="field" for="q">天体名で検索（日本語・英語・別名）<input type="search" id="q" autocomplete="off" placeholder="例：土星、Saturn、M31、ISS" aria-controls="results"></label>
+      <button class="gtEntry" type="button" id="dGalTour"><b>ガイドツアー「銀河から太陽系へ」</b><span>局所銀河群 → 天の川銀河 → 太陽近傍 → 太陽系 · 約50秒 · カメラの移動はシミュレーション</span></button>
       <div class="tabs" role="tablist"><button class="btn" type="button" role="tab" data-dtab="all" aria-selected="true">候補</button><button class="btn" type="button" role="tab" data-dtab="fav" aria-selected="false">お気に入り</button><button class="btn" type="button" role="tab" data-dtab="hist" aria-selected="false">訪問履歴</button></div>
       <ul class="results" id="results" role="listbox" aria-label="検索結果"></ul>
       <p class="callout"><b>移動</b>はカメラの演出で、実際の航行時間ではありません。<b>詳細</b>は移動せずに情報だけを表示します。</p>
@@ -722,6 +758,19 @@ html.boot-live #intro,html.boot-live #app>header.top,html.boot-live #scaleSub,ht
       </div>
     </div>
   </section>
+
+  <section id="gt" hidden aria-label="ガイドツアー「銀河から太陽系へ」">
+    <div class="gtHead"><h2 id="gtTitle">銀河から太陽系へ</h2><span class="gtSim" title="カメラの移動は演出です">シミュレーション</span></div>
+    <div class="gtMeta"><span id="gtSec"></span><span id="gtWhere"></span></div>
+    <div class="gtDots" aria-hidden="true"><span class="gtDot">局所銀河群</span><span class="gtDot">天の川銀河</span><span class="gtDot">太陽近傍</span><span class="gtDot">太陽系</span></div>
+    <div class="gtBar" role="progressbar" aria-label="ツアーの進み具合"><i id="gtBar"></i></div>
+    <p id="gtText" aria-live="polite"></p>
+    <div id="gtTags"></div>
+    <div class="gtInfo"><span id="gtDist"></span><span class="gtNote">移動は演出（シミュレーション）で、実際の飛行時間や光速とは関係ありません。距離は表示中の模型での目安です。</span></div>
+    <div class="gtBtns" id="gtRun"><button class="btn" type="button" id="gtPause" aria-pressed="false">一時停止</button><button class="btn accent" type="button" id="gtNext">次へ</button><button class="btn" type="button" id="gtQuit">終了</button></div>
+    <div class="gtBtns" id="gtEnd" hidden><button class="btn accent" type="button" id="gtExplore">太陽系を探索</button><button class="btn" type="button" id="gtBack">元の画面に戻る</button></div>
+  </section>
+  <div id="gtMark" hidden aria-hidden="true"><i></i><span id="gtMarkT"></span></div>
 
   <div id="intro" hidden role="dialog" aria-modal="true" aria-labelledby="introTitle">
     <div class="card">
@@ -1323,7 +1372,7 @@ function stepAnim(dt){if(!anim)return;if(anim.tour&&tour.paused)return;anim.t+=d
 function stepFollow(){const f=state.follow;if(!f||anim)return;const p=wpos(f.obj);tmpW.copy(p).sub(f.last);if(tmpW.lengthSq()>0){camera.position.add(tmpW);controls.target.add(tmpW);}f.last=p;}
 function onLabelClick(ent,L,opts){const inf=typeof ent.info==='function'?ent.info():ent.info;const cid=catIdForObj(ent.obj)||(ent.cid&&(CAT_BY_ID[ent.cid]?ent.cid:CID_ALIAS[ent.cid]))||null;info(inf,true,imgKeyForLabel(ent,cid));
   state.selected={id:cid,name:ent.el.textContent};if(cid)recordVisit(cid);
-  if(!(opts&&opts.nofocus)&&!fl.on&&!tour.on)focusOn(ent.obj,(ent.obj.userData&&ent.obj.userData.fd)||L.size*.08);
+  if(!(opts&&opts.nofocus)&&!fl.on&&!tour.on&&!galTour.on)focusOn(ent.obj,(ent.obj.userData&&ent.obj.userData.fd)||L.size*.08);
   saveLastView();updateWhere();}
 
 /* ---------- level switching ---------- */
@@ -1349,12 +1398,14 @@ function seamless(dir){const L=state.level,N=dir>0?L.next:L.prev;if(!N)return;
   applyLevel(N);N.update(0,0);camera.position.copy(pos);controls.target.copy(tgt);
   setFollow(dir>0&&N.anchorObj?N.anchorObj():null);
   if(!fl.on)controls.update();toast((dir>0?'縮小 → ':'拡大 → ')+N.name+'（'+N.p+'）');if(!tour.on)info(N.overview,false);}
-function checkSeamless(){const L=state.level;if(anim||L.hyp)return;
+function checkSeamless(){const L=state.level;if(anim||L.hyp||galTour.on)return;
   if(L.next&&camera.position.length()>L.outAt){seamless(1);return;}
   if(L.prev&&L.inAt&&camera.position.distanceTo(L.anchorIn())<L.inAt){seamless(-1);}}
 /* the earth-live mode (defined at the end of this file) takes over the camera while it is on */
 let earthLive={on:false,step(){},onResize(){},afterPins(){}};
-function stopAll(){tourEnd();if(camLayer.tour&&camLayer.tour.on)camLayer.tourEnd();if(fl.on)setFly(false);autoZoomStop();anim=null;}
+/* the guided tour "銀河から太陽系へ" (defined near the end of this file) */
+let galTour={on:false,step(){},stop(){}};
+function stopAll(){galTour.stop();tourEnd();if(camLayer.tour&&camLayer.tour.on)camLayer.tourEnd();if(fl.on)setFly(false);autoZoomStop();anim=null;}
 function goHome(){stopAll();closeSheets();closeIntro();state.selected=null;const i=levels.indexOf(earthL);
   if(state.level!==earthL)go(i,false,()=>{info(earthL.overview,false);updateWhere();});else{resetView(earthL);info(earthL.overview,false);}
   toast('地球の標準視点に戻りました（日時は変えていません）');updateWhere();}
@@ -1401,7 +1452,7 @@ function recommendWarp(L,notify){const v=fl.mode==='light'?C:Math.max(fl.speed,1
 function grabYawPitch(){const e=new THREE.Euler().setFromQuaternion(camera.quaternion,'YXZ');fl.yaw=e.y;fl.pitch=e.x;}
 function placePanel(){const pn=$('#panel');if(fl.on){pn.classList.add('fly');if(!isMobile())pn.style.top=($('#flight').offsetTop+$('#flight').offsetHeight+10)+'px';}else{pn.classList.remove('fly');pn.style.top='';}}
 function setFly(on){if(on===fl.on)return;fl.on=on;$('#flight').hidden=!on;$('#tFly').setAttribute('aria-pressed',String(on));controls.enabled=!on;
-  if(on){tourEnd();autoZoomStop();anim=null;setFollow(null);closeSheets();grabYawPitch();recommendWarp(state.level,false);syncFlightUI();}
+  if(on){galTour.stop();tourEnd();autoZoomStop();anim=null;setFollow(null);closeSheets();grabYawPitch();recommendWarp(state.level,false);syncFlightUI();}
   else{fl.keys={};fl.auto=false;syncPad();const fwd=V3(0,0,-1).applyQuaternion(camera.quaternion);controls.target.copy(camera.position).addScaledVector(fwd,state.level.size*.2);controls.update();}
   placePanel();updateWhere();}
 $('#tFly').addEventListener('click',()=>{if(fl.on)setFly(false);else{if(state.level.hyp)go(levels.indexOf(earthL),true);setFly(true);}});$('#fExit').addEventListener('click',()=>setFly(false));
@@ -2910,7 +2961,7 @@ function frameRect(){const W=app.clientWidth,H=app.clientHeight;const [a,b]=pRat
   return {x:(W-w)/2,y:(availH-h)/2+8,w:w,h:h};}
 function layoutFrame(){const r=frameRect();const f=$('#pFrame');f.style.left=r.x+'px';f.style.top=r.y+'px';f.style.width=r.w+'px';f.style.height=r.h+'px';
   document.querySelectorAll('[data-ratio]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.ratio===pRatio)));}
-function enterPhoto(){closeSheets();document.body.classList.add('photo');$('#photo').hidden=false;layoutFrame();toast('写真モード：枠内を撮影します');}
+function enterPhoto(){closeSheets();if(galTour.on&&galTour.pause)galTour.pause(true);document.body.classList.add('photo');$('#photo').hidden=false;layoutFrame();toast('写真モード：枠内を撮影します');}
 function exitPhoto(){document.body.classList.remove('photo');$('#photo').hidden=true;}
 document.querySelectorAll('[data-ratio]').forEach(b=>b.addEventListener('click',()=>{pRatio=b.dataset.ratio;layoutFrame();}));
 $('#tPhoto').addEventListener('click',enterPhoto);$('#pExit').addEventListener('click',exitPhoto);$('#pShoot').addEventListener('click',()=>{captureReq=true;});
@@ -2976,7 +3027,7 @@ function frame(){if(stopped)return;requestAnimationFrame(frame);
   try{const dt=Math.min(clock.getDelta(),.1);t+=dt;uiT+=dt;
     stepClock(dt);const L=state.level;
     L.update(dt,t);
-    if(fl.on){flyStep(dt);}else if(earthLive.on){earthLive.step(dt);}else{stepAnim(dt);stepFollow();stepAutoZoom(dt);controls.minDistance=(L===earthL&&controls.target.length()>RE*1.01)?0.02:L.minDist;controls.update();}
+    if(fl.on){flyStep(dt);}else if(earthLive.on){earthLive.step(dt);}else{stepAnim(dt);stepFollow();stepAutoZoom(dt);if(galTour.on)galTour.step(dt);controls.minDistance=(L===earthL&&controls.target.length()>RE*1.01)?0.02:L.minDist;controls.update();}
     stepTour(dt);stepLight(dt);stepRel(dt);
     if(!earthLive.on)checkSeamless();
     live.frame();
@@ -3481,8 +3532,134 @@ earthLive=(function(){
   Object.assign(EL,{flyDir,goPlace,enter,exit,select,closePlayer,step,onResize,buildModel,renderRows,setSheet,setTab,flyToCam,neighbour,freeRect,curAlt,get busy(){return performance.now()<EL.busyUntil;},MIN_ALT,MAX_ALT});
   return EL;})();
 
+/* ---------- guided tour "銀河から太陽系へ" (Local Group → Milky Way → solar neighbourhood → solar system) ----------
+   The camera path is a presentation (simulation), not travel time. Each scale stays in its own level; the hand-over
+   between levels uses the same seamless() mapping as manual zooming, so the view direction and the target's place on
+   screen carry over. Nothing here fetches data: it only uses objects the levels already hold. */
+galTour=(function(){
+  const G={on:false,paused:false,final:false,sec:-1,ph:0,t:0,elapsed:0,phase:null,snap:null,reduce:false,_fail:null};
+  const el=$('#gt'),mark=$('#gtMark');
+  const ROT=(v,a)=>{const c=Math.cos(a),s=Math.sin(a);return V3(v.x*c+v.z*s,v.y,-v.x*s+v.z*c).normalize();};
+  const N=(x,y,z)=>V3(x,y,z).normalize();
+  const D_MW=N(.35,.62,.7),D_SOL=N(.2,.5,1),D_END=N(.15,.55,1);
+  /* distance that keeps a region of half-width rx and half-height ry inside the free part of the screen (above the tour panel) */
+  function fit(base,rx,ry){const t=Math.tan(camera.fov*Math.PI/360);const w=appW||1,h=appH||1;const hh=el.hidden?0:el.offsetHeight;const free=Math.max(.3,(h-hh)/h);
+    return Math.max(base,Math.max(rx/(t*w/h),ry/(t*free))*1.1);}
+  function m31(){return REG.m31?REG.m31.position.clone():null;}
+  function lgDir(){const m=m31();const u=m.clone().normalize();const side=V3(0,1,0).cross(u);if(side.lengthSq()<1e-6)side.set(1,0,0);return side.normalize().add(V3(0,.8,0)).normalize();}
+  function sunOut(){return SUN_MW.clone().setY(0).normalize().multiplyScalar(.6).add(V3(0,.8,0)).normalize();}
+  /* sections: pose = composed view used to start the section (skip / reduced motion); phases = camera moves within the section */
+  const SEC=[
+    {L:lg,name:'局所銀河群',
+      text:'天の川銀河は、アンドロメダ銀河（約250万光年先）などとともに局所銀河群をつくっています。銀河の位置は観測された方向と距離から置き、形と粒の数は見た目のイメージです。',
+      tags:[['b-obs','位置・距離：観測値'],['b-model','銀河の形：イメージ']],
+      distTo:()=>V3(0,0,0),distName:'天の川銀河まで',markAt:()=>V3(0,0,0),markText:'目的地：天の川銀河',
+      pose:()=>({tgt:m31().multiplyScalar(.45),dir:lgDir(),dist:fit(600,150,90)}),
+      phases:[{dur:6.5,to:f=>({tgt:m31().multiplyScalar(.45),dir:ROT(f.dir,.14),dist:fit(540,150,90)})},
+              {dur:6.5,to:()=>({tgt:V3(0,0,0),dir:D_MW,dist:22}),hand:true}]},
+    {L:mw,name:'天の川銀河',
+      text:'太陽系は銀河の中心ではなく、中心から約2万6,700光年離れた円盤の中にあります。円盤の星の分布と腕の形は模式図です。',
+      tags:[['b-obs','中心からの距離：観測値'],['b-model','腕・星の分布：模式図']],
+      distTo:()=>SUN_MW.clone(),distName:'太陽まで',markAt:()=>SUN_MW.clone(),markText:'目的地：太陽系',
+      pose:()=>({tgt:V3(0,0,0),dir:D_MW,dist:Math.max(220,fit(105,55,35)*1.6)}),
+      phases:[{dur:7,to:f=>({tgt:V3(0,0,0),dir:ROT(f.dir,.2),dist:fit(105,55,35)})},
+              {dur:8,to:()=>({tgt:SUN_MW.clone(),dir:sunOut(),dist:.16}),hand:true}]},
+    {L:stars,name:'太陽近傍',
+      text:'太陽のまわりの恒星は、観測された方向と距離（視差）で置いています。太陽に近づくと、距離の単位が光年から天文単位（au）に変わります。',
+      tags:[['b-obs','恒星の位置・距離：観測値']],
+      distTo:()=>V3(0,0,0),distName:'太陽まで',markAt:()=>V3(0,0,0),markText:'目的地：太陽',
+      pose:()=>({tgt:V3(0,0,0),dir:sunOut(),dist:Math.max(480,fit(110,60,40)*1.6)}),
+      phases:[{dur:7,to:f=>({tgt:V3(0,0,0),dir:ROT(f.dir,.26),dist:fit(110,60,40)})},
+              {dur:7,to:()=>({tgt:V3(0,0,0),dir:D_SOL,dist:.05}),hand:true}]},
+    {L:solar,name:'太陽系',
+      text:'太陽と8つの惑星の軌道です。惑星の位置は、表示中の日時からJPLの近似軌道要素で計算しています。',
+      tags:[['b-obs','惑星の位置：計算値']],
+      distTo:()=>V3(0,0,0),distName:'太陽まで',markAt:()=>V3(0,0,0),markText:'太陽',
+      pose:()=>({tgt:V3(0,0,0),dir:D_END,dist:fit(520,300,170)}),
+      phases:[{dur:7,to:()=>({tgt:V3(0,0,0),dir:D_END,dist:fit(520,300,170)}),out:true}]}
+  ];
+  const REDUCE_HOLD=10;
+  const TOTAL=()=>G.reduce?SEC.length*REDUCE_HOLD:SEC.reduce((a,s)=>a+s.phases.reduce((b,p)=>b+p.dur,0),0);
+  const startOf=i=>G.reduce?i*REDUCE_HOLD:SEC.slice(0,i).reduce((a,s)=>a+s.phases.reduce((b,p)=>b+p.dur,0),0);
+  const ease=k=>k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2,easeOut=k=>1-Math.pow(1-k,3);
+  function pose(){const off=camera.position.clone().sub(controls.target);return {tgt:controls.target.clone(),dir:off.lengthSq()>0?off.clone().normalize():V3(0,.3,1).normalize(),dist:Math.max(off.length(),1e-9)};}
+  function setPose(p){controls.target.copy(p.tgt);camera.position.copy(p.tgt).addScaledVector(p.dir,p.dist);camera.lookAt(p.tgt);}
+  function ready(){return !!(lg&&mw&&stars&&solar&&REG.m31&&REG.mwlg&&REG.sgra&&SUN_MW&&lg.group.children.length&&mw.group.children.length&&stars.group.children.length&&solar.group.children.length);}
+  /* ----- HUD ----- */
+  function hud(){const s=SEC[G.sec];if(!s)return;
+    $('#gtSec').textContent=(G.sec+1)+' / '+SEC.length+'　'+s.name;$('#gtWhere').textContent='現在地：'+s.L.name+'（'+s.L.p+'）';
+    $('#gtText').textContent=G.final?'到着しました。このまま太陽系を見て回るか、ツアーを始める前の画面に戻れます。':s.text;
+    const tg=$('#gtTags');tg.textContent='';s.tags.forEach(t=>{const b=document.createElement('span');b.className='gtTag '+t[0];b.textContent=t[1];tg.appendChild(b);});
+    $('#gtTitle').textContent=G.final?'太陽系に到着':'銀河から太陽系へ';
+    [...el.querySelectorAll('.gtDot')].forEach((d,i)=>{d.dataset.st=i<G.sec||G.final?'done':i===G.sec?'now':'wait';});
+    $('#gtRun').hidden=G.final;$('#gtEnd').hidden=!G.final;
+    $('#gtPause').textContent=G.paused?'再開':'一時停止';$('#gtPause').setAttribute('aria-pressed',String(G.paused));
+    $('#gtNext').hidden=G.sec>=SEC.length-1;dist();applyOffset();}
+  function dist(){const s=SEC[G.sec];if(!s)return;const m=camera.position.distanceTo(s.distTo())*state.level.mPerUnit;
+    $('#gtDist').textContent=s.distName+' 約'+fmtDist(m);
+    const k=G.final?1:Math.min(1,(startOf(G.sec)+G.elapsed)/TOTAL());$('#gtBar').style.width=(k*100).toFixed(1)+'%';}
+  /* keep the scene's centre above the tour panel: shift the projection up by half the panel's height */
+  let offSig='';
+  function applyOffset(){const w=appW,h=appH;const hh=el.hidden?0:el.offsetHeight;const off=Math.round(Math.min(h*.3,hh*.5));const sig=w+'x'+h+':'+off;if(sig===offSig)return;offSig=sig;
+    if(off>0)camera.setViewOffset(w,h,0,off,w,h);else camera.clearViewOffset();}
+  const tv=V3(0,0,0);
+  function placeMark(){const s=SEC[G.sec];if(!G.on||!s||state.level!==s.L){mark.hidden=true;return;}
+    tv.copy(s.markAt());if(state.level===solar&&G.final){mark.hidden=true;return;}tv.project(camera);
+    if(tv.z>1||Math.abs(tv.x)>1.05||Math.abs(tv.y)>1.05){mark.hidden=true;return;}
+    const mx=(tv.x*.5+.5)*appW;mark.hidden=false;mark.classList.toggle('left',mx>appW-150);mark.style.transform='translate('+mx.toFixed(1)+'px,'+((-tv.y*.5+.5)*appH).toFixed(1)+'px)';
+    if(mark.dataset.t!==s.markText){mark.dataset.t=s.markText;$('#gtMarkT').textContent=s.markText;}}
+  /* ----- flow ----- */
+  function fadeSwap(fn){const f=$('#fade');f.classList.add('on','quick');setTimeout(()=>{try{fn();}catch(e){fail(e);}f.classList.remove('on');setTimeout(()=>f.classList.remove('quick'),220);},180);}
+  function enterLevel(L){if(state.level!==L){applyLevel(L);L.update(0,0);}}
+  function beginPhase(){const s=SEC[G.sec];const ph=s.phases[G.ph];const f=pose();G.phase={ph,from:f,to:ph.to(f),t:0};}
+  function startSection(i,jump){G.sec=i;G.ph=0;G.elapsed=0;
+    if(jump||G.reduce){const s=SEC[i];fadeSwap(()=>{if(!G.on)return;enterLevel(s.L);setPose(s.pose());info(s.L.overview,false);if(G.reduce)G.phase={hold:true,t:0};else beginPhase();hud();});G.phase=null;hud();return;}
+    beginPhase();hud();}
+  function nextSection(){if(G.sec+1>=SEC.length){finish();return;}startSection(G.sec+1,true);}
+  function handover(){const want=SEC[G.sec+1];if(!want){finish();return;}
+    if(state.level.prev===want.L)seamless(-1);
+    if(state.level!==want.L){startSection(G.sec+1,true);return;}   /* could not hand over smoothly: switch with a short fade */
+    G.sec++;G.ph=0;G.elapsed=0;beginPhase();hud();}
+  function step(dt){if(!G.on)return;try{
+      if(G._fail==='step')throw new Error('test failure');
+      if(G.paused||G.final||!G.phase){applyOffset();placeMark();return;}
+      const P=G.phase;P.t+=dt;G.elapsed+=dt;
+      if(P.hold){if(P.t>=REDUCE_HOLD){if(G.sec+1>=SEC.length)finish();else startSection(G.sec+1,false);}dist();placeMark();return;}
+      const k=Math.min(1,P.t/P.ph.dur),e=P.ph.out?easeOut(k):ease(k);
+      const tgt=P.from.tgt.clone().lerp(P.to.tgt,e);const dir=P.from.dir.clone().lerp(P.to.dir,e);if(dir.lengthSq()<1e-9)dir.copy(P.to.dir);dir.normalize();
+      const d=Math.exp(Math.log(P.from.dist)+(Math.log(P.to.dist)-Math.log(P.from.dist))*e);
+      setPose({tgt,dir,dist:d});
+      if(k>=1){const s=SEC[G.sec];if(P.ph.hand){handover();}else if(G.ph+1<s.phases.length){G.ph++;beginPhase();}else finish();}
+      if((G.uiT=(G.uiT||0)+dt)>.2){G.uiT=0;dist();applyOffset();}placeMark();}
+    catch(e){fail(e);}}
+  function snapshot(){return {L:state.level,pos:camera.position.clone(),tgt:controls.target.clone(),sel:state.selected?Object.assign({},state.selected):null,follow:state.follow&&state.follow.obj,ctl:controls.enabled};}
+  function restore(s){if(!s)return;if(state.level!==s.L){applyLevel(s.L);s.L.update(0,0);}camera.position.copy(s.pos);controls.target.copy(s.tgt);camera.lookAt(s.tgt);
+    state.selected=s.sel;setFollow(s.follow||null);info(s.L.overview,false);saveLastView();updateWhere();}
+  function teardown(){G.on=false;G.paused=false;G.phase=null;anim=null;el.hidden=true;mark.hidden=true;$('#panel').classList.remove('touring');app.classList.remove('galtour');
+    controls.enabled=fl.on?false:(G.snap?G.snap.ctl:true);camera.clearViewOffset();offSig='';resize();const f=$('#fade');f.classList.remove('on','quick');}
+  function start(){if(G.on||earthLive.on)return false;
+    if(!ready()){toast('ツアーに必要な表示データを準備できなかったため、開始できませんでした（画面はそのままです）');return false;}
+    stopAll();closeSheets();if(typeof closeIntro==='function')closeIntro();
+    G.snap=snapshot();G.on=true;G.paused=false;G.final=false;G.reduce=!!reduceMotion;G._fail=G._fail==='step'?'step':null;
+    setFollow(null);anim=null;controls.enabled=false;el.hidden=false;$('#panel').classList.add('touring');app.classList.add('galtour');resize();
+    startSection(0,true);return true;}
+  function finish(){G.final=true;G.paused=false;G.phase=null;controls.enabled=false;hud();placeMark();}
+  function explore(){if(!G.on)return;teardown();G.snap=null;controls.enabled=true;state.selected=null;setFollow(null);info(solar.overview,false);saveLastView();updateWhere();toast('太陽系を自由に見て回れます');}
+  function quit(){if(!G.on)return;const s=G.snap;teardown();restore(s);G.snap=null;toast('ツアーを終了し、開始前の画面に戻りました');}
+  function stop(){if(!G.on)return;teardown();G.snap=null;controls.enabled=!fl.on;}   /* another action took over the view: just stop, nothing keeps moving */
+  function fail(e){console.error(e);if(!G.on)return;const s=G.snap;teardown();try{restore(s);}catch(e2){console.error(e2);}G.snap=null;toast('ツアーを続けられなかったため、開始前の画面に戻りました');}
+  function pause(p){if(!G.on||G.final)return;G.paused=p;hud();}
+  $('#gtPause').addEventListener('click',()=>pause(!G.paused));
+  $('#gtNext').addEventListener('click',()=>{if(!G.on||G.final)return;G.paused=false;nextSection();});
+  $('#gtQuit').addEventListener('click',quit);$('#gtBack').addEventListener('click',quit);$('#gtExplore').addEventListener('click',explore);
+  $('#dGalTour').addEventListener('click',start);
+  document.addEventListener('keydown',e=>{if(G.on&&e.key==='Escape'){e.preventDefault();quit();}});
+  document.addEventListener('visibilitychange',()=>{if(document.hidden&&G.on&&!G.final&&!G.paused)pause(true);});
+  return Object.assign(G,{start,stop,quit,explore,pause,step,SEC,TOTAL});
+})();
+
 window.__cosmosDebug={IMG,LABEL_IMG,figureFor,state,fl,tour,rel,store,PROVIDERS,CAT,CAT_BY_ID,REG,levels,search,parseHash,applyHash,makeHash,relCompute,live,setRealtime,goHome,tourStart,tourPause,travel,emDistAu,
-  get level(){return state.level.key;},camLayer,camera,controls,toggleFav,renderResults,get earthLive(){return earthLive;},get geoLayer(){return geoLayer;},get glLost(){return glLost;},SKYS,skyState,skyDome,stars3D,smallBodies,moonObjs,smallPosAU,ensureImg,entObj,entAvail,CID_ALIAS,dso3dObjs,galaxies3D,lookToward,applySkyState,placeLabels,get anim(){return anim;},get autoZoom(){return autoZoom;},sendLight,lightPulse,inPlanetRange};
+  get level(){return state.level.key;},camLayer,camera,controls,toggleFav,renderResults,get earthLive(){return earthLive;},get galTour(){return galTour;},get appliedLevel(){return state.level;},get geoLayer(){return geoLayer;},get glLost(){return glLost;},SKYS,skyState,skyDome,stars3D,smallBodies,moonObjs,smallPosAU,ensureImg,entObj,entAvail,CID_ALIAS,dso3dObjs,galaxies3D,lookToward,applySkyState,placeLabels,get anim(){return anim;},get autoZoom(){return autoZoom;},sendLight,lightPulse,inPlanetRange};
 }catch(e){console.error(e);fatal('初期化中にエラーが発生しました','アプリの準備中に問題が起きました。再試行するか、軽量表示をお試しください。',String(e&&e.stack||e));}
 })();
 </script>
