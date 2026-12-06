@@ -2592,6 +2592,60 @@
     "webcams.json": "OK（3065件）",
     "webcams-status.json": "OK（3064件）"
    }
+  },
+  {
+   "at": "2026-12-06T12:14:29.246Z",
+   "job": "discover",
+   "ok": true,
+   "fatal": null,
+   "total": 3065,
+   "previous": 3065,
+   "sources": {
+    "digitraffic": {
+     "status": "ok",
+     "count": 808,
+     "skipped": 0
+    },
+    "hongkong": {
+     "status": "ok",
+     "count": 1013,
+     "skipped": 0
+    },
+    "drivebc": {
+     "status": "ok",
+     "count": 992,
+     "skipped": 0
+    },
+    "nsw": {
+     "status": "ok",
+     "count": 252,
+     "skipped": 0
+    },
+    "tfl": {
+     "status": "disabled",
+     "count": 0
+    },
+    "caltrans": {
+     "status": "disabled",
+     "count": 0
+    },
+    "windy": {
+     "status": "disabled",
+     "count": 0
+    }
+   },
+   "youtube": "チャンネル 15 件を確認し、新しい候補 2 件",
+   "ms": 3943
+  },
+  {
+   "at": "2026-12-06T12:14:33.288Z",
+   "job": "validate",
+   "ok": true,
+   "report": {
+    "livecams.json": "OK（97件）",
+    "webcams.json": "OK（3065件）",
+    "webcams-status.json": "OK（3065件）"
+   }
   }
  ]
 }
