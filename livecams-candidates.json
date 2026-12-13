@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "meta": {
-  "updatedAt": "2026-12-12T18:35:29.656Z",
+  "updatedAt": "2026-12-13T18:03:47.225Z",
   "status": "ok",
-  "message": "チャンネル 15 件を確認し、新しい候補 3 件",
+  "message": "チャンネル 15 件を確認し、新しい候補 7 件",
   "searchCalls": 15
  },
  "candidates": [
@@ -203,7 +203,7 @@
    "channelId": "UCGrZAL2OKyKHj5flMIVU72A",
    "channelTitle": "STV札幌テレビ放送 公式",
    "firstSeenAt": "2026-10-21T08:43:40.574Z",
-   "lastSeenAt": "2026-12-07T13:52:25.008Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -213,7 +213,7 @@
    "channelId": "UCGrZAL2OKyKHj5flMIVU72A",
    "channelTitle": "STV札幌テレビ放送 公式",
    "firstSeenAt": "2026-10-21T08:43:40.574Z",
-   "lastSeenAt": "2026-12-07T13:52:25.008Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -223,7 +223,7 @@
    "channelId": "UCJLjpq7pTJRbP3vtx0LxB9Q",
    "channelTitle": "Taipei Travel Live Cam  台北觀光即時影像 ",
    "firstSeenAt": "2026-10-21T08:43:40.574Z",
-   "lastSeenAt": "2026-12-08T14:41:03.432Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -233,7 +233,7 @@
    "channelId": "UCJLjpq7pTJRbP3vtx0LxB9Q",
    "channelTitle": "Taipei Travel Live Cam  台北觀光即時影像 ",
    "firstSeenAt": "2026-10-21T08:43:40.574Z",
-   "lastSeenAt": "2026-12-08T14:41:03.432Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -243,7 +243,7 @@
    "channelId": "UCK_BLeXdJeHqA1SlC79CruQ",
    "channelTitle": "Port Lincoln Osprey",
    "firstSeenAt": "2026-10-21T08:43:40.574Z",
-   "lastSeenAt": "2026-12-08T14:41:03.432Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -253,7 +253,7 @@
    "channelId": "UCMfjW-9aZnsR-Rq-Ngo4CpQ",
    "channelTitle": "Explore African Wildlife",
    "firstSeenAt": "2026-10-22T08:45:47.839Z",
-   "lastSeenAt": "2026-12-08T14:41:03.432Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -263,7 +263,7 @@
    "channelId": "UCMpn1qLudF-zb4M4bqxLIbw",
    "channelTitle": "I Love You Venice",
    "firstSeenAt": "2026-10-22T08:45:47.839Z",
-   "lastSeenAt": "2026-12-08T14:41:03.432Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -273,7 +273,7 @@
    "channelId": "UCMpn1qLudF-zb4M4bqxLIbw",
    "channelTitle": "I Love You Venice",
    "firstSeenAt": "2026-10-22T08:45:47.839Z",
-   "lastSeenAt": "2026-12-08T14:41:03.432Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -283,7 +283,7 @@
    "channelId": "UCMpn1qLudF-zb4M4bqxLIbw",
    "channelTitle": "I Love You Venice",
    "firstSeenAt": "2026-10-22T08:45:47.839Z",
-   "lastSeenAt": "2026-12-08T14:41:03.432Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -293,7 +293,7 @@
    "channelId": "UCMpn1qLudF-zb4M4bqxLIbw",
    "channelTitle": "I Love You Venice",
    "firstSeenAt": "2026-10-22T08:45:47.839Z",
-   "lastSeenAt": "2026-12-08T14:41:03.432Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -303,7 +303,7 @@
    "channelId": "UCMpn1qLudF-zb4M4bqxLIbw",
    "channelTitle": "I Love You Venice",
    "firstSeenAt": "2026-10-22T08:45:47.839Z",
-   "lastSeenAt": "2026-12-08T14:41:03.432Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -313,7 +313,7 @@
    "channelId": "UCMpn1qLudF-zb4M4bqxLIbw",
    "channelTitle": "I Love You Venice",
    "firstSeenAt": "2026-10-22T08:45:47.839Z",
-   "lastSeenAt": "2026-12-08T14:41:03.432Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -323,7 +323,7 @@
    "channelId": "UCMpn1qLudF-zb4M4bqxLIbw",
    "channelTitle": "I Love You Venice",
    "firstSeenAt": "2026-10-22T08:45:47.839Z",
-   "lastSeenAt": "2026-12-08T14:41:03.432Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -333,7 +333,7 @@
    "channelId": "UCMpn1qLudF-zb4M4bqxLIbw",
    "channelTitle": "I Love You Venice",
    "firstSeenAt": "2026-10-22T08:45:47.839Z",
-   "lastSeenAt": "2026-12-08T14:41:03.432Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -343,7 +343,7 @@
    "channelId": "UCMpn1qLudF-zb4M4bqxLIbw",
    "channelTitle": "I Love You Venice",
    "firstSeenAt": "2026-10-22T08:45:47.839Z",
-   "lastSeenAt": "2026-12-08T14:41:03.432Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -353,7 +353,7 @@
    "channelId": "UCMpn1qLudF-zb4M4bqxLIbw",
    "channelTitle": "I Love You Venice",
    "firstSeenAt": "2026-10-22T08:45:47.839Z",
-   "lastSeenAt": "2026-12-08T14:41:03.432Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -363,7 +363,7 @@
    "channelId": "UCMpn1qLudF-zb4M4bqxLIbw",
    "channelTitle": "I Love You Venice",
    "firstSeenAt": "2026-10-22T08:45:47.839Z",
-   "lastSeenAt": "2026-12-08T14:41:03.432Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -373,7 +373,7 @@
    "channelId": "UCMpn1qLudF-zb4M4bqxLIbw",
    "channelTitle": "I Love You Venice",
    "firstSeenAt": "2026-10-22T08:45:47.839Z",
-   "lastSeenAt": "2026-12-08T14:41:03.432Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -383,7 +383,7 @@
    "channelId": "UCMpn1qLudF-zb4M4bqxLIbw",
    "channelTitle": "I Love You Venice",
    "firstSeenAt": "2026-10-22T08:45:47.839Z",
-   "lastSeenAt": "2026-12-08T14:41:03.432Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -393,7 +393,7 @@
    "channelId": "UCMpn1qLudF-zb4M4bqxLIbw",
    "channelTitle": "I Love You Venice",
    "firstSeenAt": "2026-10-22T08:45:47.839Z",
-   "lastSeenAt": "2026-12-08T14:41:03.432Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -403,7 +403,7 @@
    "channelId": "UCMpn1qLudF-zb4M4bqxLIbw",
    "channelTitle": "I Love You Venice",
    "firstSeenAt": "2026-10-22T08:45:47.839Z",
-   "lastSeenAt": "2026-12-08T14:41:03.432Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -413,7 +413,7 @@
    "channelId": "UCMpn1qLudF-zb4M4bqxLIbw",
    "channelTitle": "I Love You Venice",
    "firstSeenAt": "2026-10-22T08:45:47.839Z",
-   "lastSeenAt": "2026-12-08T14:41:03.432Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -423,7 +423,7 @@
    "channelId": "UCMpn1qLudF-zb4M4bqxLIbw",
    "channelTitle": "I Love You Venice",
    "firstSeenAt": "2026-10-22T08:45:47.839Z",
-   "lastSeenAt": "2026-12-08T14:41:03.432Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -433,7 +433,7 @@
    "channelId": "UCMpn1qLudF-zb4M4bqxLIbw",
    "channelTitle": "I Love You Venice",
    "firstSeenAt": "2026-10-22T08:45:47.839Z",
-   "lastSeenAt": "2026-12-08T14:41:03.432Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -443,7 +443,7 @@
    "channelId": "UCMpn1qLudF-zb4M4bqxLIbw",
    "channelTitle": "I Love You Venice",
    "firstSeenAt": "2026-10-22T08:45:47.839Z",
-   "lastSeenAt": "2026-12-08T14:41:03.432Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -453,7 +453,7 @@
    "channelId": "UCMpn1qLudF-zb4M4bqxLIbw",
    "channelTitle": "I Love You Venice",
    "firstSeenAt": "2026-10-22T08:45:47.839Z",
-   "lastSeenAt": "2026-12-08T14:41:03.432Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -463,7 +463,7 @@
    "channelId": "UCMpn1qLudF-zb4M4bqxLIbw",
    "channelTitle": "I Love You Venice",
    "firstSeenAt": "2026-10-22T08:45:47.839Z",
-   "lastSeenAt": "2026-12-08T14:41:03.432Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -473,7 +473,7 @@
    "channelId": "UCQI1rdPytw4jDAjwqXVSgfA",
    "channelTitle": "Explore Panda and Polar Bear Cams",
    "firstSeenAt": "2026-10-22T08:45:47.839Z",
-   "lastSeenAt": "2026-12-08T14:41:03.432Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -483,7 +483,7 @@
    "channelId": "UCQI1rdPytw4jDAjwqXVSgfA",
    "channelTitle": "Explore Panda and Polar Bear Cams",
    "firstSeenAt": "2026-10-22T08:45:47.839Z",
-   "lastSeenAt": "2026-12-08T14:41:03.432Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -493,7 +493,7 @@
    "channelId": "UCQYD2m67h_Y85VD6t3LHcsQ",
    "channelTitle": "PeaceBridgeAuthority",
    "firstSeenAt": "2026-10-22T08:45:47.839Z",
-   "lastSeenAt": "2026-12-08T14:41:03.432Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -503,7 +503,7 @@
    "channelId": "UCQYD2m67h_Y85VD6t3LHcsQ",
    "channelTitle": "PeaceBridgeAuthority",
    "firstSeenAt": "2026-10-22T08:45:47.839Z",
-   "lastSeenAt": "2026-12-08T14:41:03.432Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -513,7 +513,7 @@
    "channelId": "UCQYD2m67h_Y85VD6t3LHcsQ",
    "channelTitle": "PeaceBridgeAuthority",
    "firstSeenAt": "2026-10-22T08:45:47.839Z",
-   "lastSeenAt": "2026-12-08T14:41:03.432Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -523,7 +523,7 @@
    "channelId": "UCQYD2m67h_Y85VD6t3LHcsQ",
    "channelTitle": "PeaceBridgeAuthority",
    "firstSeenAt": "2026-10-22T08:45:47.839Z",
-   "lastSeenAt": "2026-12-08T14:41:03.432Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -533,7 +533,7 @@
    "channelId": "UCQqyZgPh9Lu0w_rmWWBvuNg",
    "channelTitle": "阿里山國家風景區管理處",
    "firstSeenAt": "2026-10-22T08:45:47.839Z",
-   "lastSeenAt": "2026-12-08T14:41:03.432Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -543,7 +543,7 @@
    "channelId": "UCQqyZgPh9Lu0w_rmWWBvuNg",
    "channelTitle": "阿里山國家風景區管理處",
    "firstSeenAt": "2026-10-22T08:45:47.839Z",
-   "lastSeenAt": "2026-12-08T14:41:03.432Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -553,7 +553,7 @@
    "channelId": "UCQqyZgPh9Lu0w_rmWWBvuNg",
    "channelTitle": "阿里山國家風景區管理處",
    "firstSeenAt": "2026-10-22T08:45:47.839Z",
-   "lastSeenAt": "2026-12-08T14:41:03.432Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2643,7 +2643,7 @@
    "channelId": "UCGrZAL2OKyKHj5flMIVU72A",
    "channelTitle": "STV札幌テレビ放送 公式",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-12-07T13:52:25.008Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2653,7 +2653,7 @@
    "channelId": "UCGrZAL2OKyKHj5flMIVU72A",
    "channelTitle": "STV札幌テレビ放送 公式",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-12-07T13:52:25.008Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2663,7 +2663,7 @@
    "channelId": "UCGrZAL2OKyKHj5flMIVU72A",
    "channelTitle": "STV札幌テレビ放送 公式",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-12-07T13:52:25.008Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2673,7 +2673,7 @@
    "channelId": "UCJLjpq7pTJRbP3vtx0LxB9Q",
    "channelTitle": "Taipei Travel Live Cam  台北觀光即時影像 ",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-12-08T14:41:03.432Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2683,7 +2683,7 @@
    "channelId": "UCJLjpq7pTJRbP3vtx0LxB9Q",
    "channelTitle": "Taipei Travel Live Cam  台北觀光即時影像 ",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-12-08T14:41:03.432Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2693,7 +2693,7 @@
    "channelId": "UCJLjpq7pTJRbP3vtx0LxB9Q",
    "channelTitle": "Taipei Travel Live Cam  台北觀光即時影像 ",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-12-08T14:41:03.432Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2703,7 +2703,7 @@
    "channelId": "UCJW_nwNBvudCacX7c5hR6aA",
    "channelTitle": "Waikiki Aquarium",
    "firstSeenAt": "2026-10-27T09:10:42.574Z",
-   "lastSeenAt": "2026-12-08T14:41:03.432Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2723,7 +2723,7 @@
    "channelId": "UCMfjW-9aZnsR-Rq-Ngo4CpQ",
    "channelTitle": "Explore African Wildlife",
    "firstSeenAt": "2026-10-27T09:10:42.574Z",
-   "lastSeenAt": "2026-12-08T14:41:03.432Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2733,7 +2733,7 @@
    "channelId": "UCMfjW-9aZnsR-Rq-Ngo4CpQ",
    "channelTitle": "Explore African Wildlife",
    "firstSeenAt": "2026-10-27T09:10:42.574Z",
-   "lastSeenAt": "2026-12-08T14:41:03.432Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2743,7 +2743,7 @@
    "channelId": "UCMpn1qLudF-zb4M4bqxLIbw",
    "channelTitle": "I Love You Venice",
    "firstSeenAt": "2026-10-27T09:10:42.574Z",
-   "lastSeenAt": "2026-12-08T14:41:03.432Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2753,7 +2753,7 @@
    "channelId": "UCMpn1qLudF-zb4M4bqxLIbw",
    "channelTitle": "I Love You Venice",
    "firstSeenAt": "2026-10-27T09:10:42.574Z",
-   "lastSeenAt": "2026-12-08T14:41:03.432Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2783,7 +2783,7 @@
    "channelId": "UCQqyZgPh9Lu0w_rmWWBvuNg",
    "channelTitle": "阿里山國家風景區管理處",
    "firstSeenAt": "2026-10-27T09:10:42.574Z",
-   "lastSeenAt": "2026-12-08T14:41:03.432Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2793,7 +2793,7 @@
    "channelId": "UCQqyZgPh9Lu0w_rmWWBvuNg",
    "channelTitle": "阿里山國家風景區管理處",
    "firstSeenAt": "2026-10-27T09:10:42.574Z",
-   "lastSeenAt": "2026-12-08T14:41:03.432Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2803,7 +2803,7 @@
    "channelId": "UCQqyZgPh9Lu0w_rmWWBvuNg",
    "channelTitle": "阿里山國家風景區管理處",
    "firstSeenAt": "2026-10-27T09:10:42.574Z",
-   "lastSeenAt": "2026-12-08T14:41:03.432Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2894,16 +2894,6 @@
    "channelTitle": "Kominfo Gunungkidul",
    "firstSeenAt": "2026-11-03T11:04:12.820Z",
    "lastSeenAt": "2026-11-18T11:56:58.676Z",
-   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
-   "dismissed": false
-  },
-  {
-   "videoId": "FZWO6rX4OHk",
-   "title": "LIVE PEMANTAUAN CCTV SIMPANG 3 KAPANEWON NGLIPAR BARAT",
-   "channelId": "UCkEiJMkX7n3rZpZ2PDVc3Ow",
-   "channelTitle": "Kominfo Gunungkidul",
-   "firstSeenAt": "2026-11-03T11:04:12.820Z",
-   "lastSeenAt": "2026-11-13T11:15:32.326Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -3224,26 +3214,6 @@
    "channelTitle": "大阪NEWS【テレビ大阪ニュース】",
    "firstSeenAt": "2026-11-13T11:15:32.326Z",
    "lastSeenAt": "2026-12-09T17:02:07.626Z",
-   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
-   "dismissed": false
-  },
-  {
-   "videoId": "9QhnHfCR8C0",
-   "title": "LIVE PEMANTAUAN CCTV LALULINTAS SIMPANG TIGA NGAWEN TIMUR",
-   "channelId": "UCkEiJMkX7n3rZpZ2PDVc3Ow",
-   "channelTitle": "Kominfo Gunungkidul",
-   "firstSeenAt": "2026-11-13T11:15:32.326Z",
-   "lastSeenAt": "2026-11-13T11:15:32.326Z",
-   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
-   "dismissed": false
-  },
-  {
-   "videoId": "Ht3LTy1buTw",
-   "title": "【イッキ見】最新ニュース 11月13日夜〈FNNプライムオンライン〉",
-   "channelId": "UCoQBJMzcwmXrRSHBFAlTsIw",
-   "channelTitle": "FNNプライムオンライン",
-   "firstSeenAt": "2026-11-13T11:15:32.326Z",
-   "lastSeenAt": "2026-11-13T11:15:32.326Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -4283,7 +4253,7 @@
    "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
    "channelTitle": "NASA",
    "firstSeenAt": "2026-12-08T14:41:03.432Z",
-   "lastSeenAt": "2026-12-08T14:41:03.432Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -4363,7 +4333,7 @@
    "channelId": "UCOZv-6MiXqJdLpmYtR431Ow",
    "channelTitle": "STVニュース北海道",
    "firstSeenAt": "2026-12-08T14:41:03.432Z",
-   "lastSeenAt": "2026-12-08T14:41:03.432Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -4476,7 +4446,77 @@
    "lastSeenAt": "2026-12-12T18:35:29.656Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
+  },
+  {
+   "videoId": "a9Lrl0o0TQc",
+   "title": "ライブカメラ  岩見沢(STV札幌テレビ放送)北海道岩見沢市 /Live Camera Iwamizawa , Hokkaido",
+   "channelId": "UCGrZAL2OKyKHj5flMIVU72A",
+   "channelTitle": "STV札幌テレビ放送 公式",
+   "firstSeenAt": "2026-12-13T18:03:47.225Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
+   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
+   "dismissed": false
+  },
+  {
+   "videoId": "hnDLmPivo2k",
+   "title": "Marejadas UV || Reñaca || Viña del Mar || Chile en vivo",
+   "channelId": "UCMfVFofrKT5qV71nG-sDBRg",
+   "channelTitle": "Marejadas UV",
+   "firstSeenAt": "2026-12-13T18:03:47.225Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
+   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
+   "dismissed": false
+  },
+  {
+   "videoId": "e-odqwX3m90",
+   "title": "Marejadas UV || Av. Perú || Viña del Mar || Chile en vivo",
+   "channelId": "UCMfVFofrKT5qV71nG-sDBRg",
+   "channelTitle": "Marejadas UV",
+   "firstSeenAt": "2026-12-13T18:03:47.225Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
+   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
+   "dismissed": false
+  },
+  {
+   "videoId": "1PgVUorgg_4",
+   "title": "Marejadas UV || Playa Las Torpederas || Valparaíso || chile en vivo",
+   "channelId": "UCMfVFofrKT5qV71nG-sDBRg",
+   "channelTitle": "Marejadas UV",
+   "firstSeenAt": "2026-12-13T18:03:47.225Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
+   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
+   "dismissed": false
+  },
+  {
+   "videoId": "sY-JbCjYKxk",
+   "title": "Marejadas UV || Mejillones || Chile en vivo",
+   "channelId": "UCMfVFofrKT5qV71nG-sDBRg",
+   "channelTitle": "Marejadas UV",
+   "firstSeenAt": "2026-12-13T18:03:47.225Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
+   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
+   "dismissed": false
+  },
+  {
+   "videoId": "wjJZComkQkU",
+   "title": "Marejadas UV || Pichilemu || Chile en vivo",
+   "channelId": "UCMfVFofrKT5qV71nG-sDBRg",
+   "channelTitle": "Marejadas UV",
+   "firstSeenAt": "2026-12-13T18:03:47.225Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
+   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
+   "dismissed": false
+  },
+  {
+   "videoId": "Ba-cCVoMkXo",
+   "title": "Marejadas UV || Rapa Nui || Chile en vivo",
+   "channelId": "UCMfVFofrKT5qV71nG-sDBRg",
+   "channelTitle": "Marejadas UV",
+   "firstSeenAt": "2026-12-13T18:03:47.225Z",
+   "lastSeenAt": "2026-12-13T18:03:47.225Z",
+   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
+   "dismissed": false
   }
  ],
- "channelCursor": 23
+ "channelCursor": 38
 }
