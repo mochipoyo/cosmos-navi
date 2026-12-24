@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "meta": {
-  "updatedAt": "2026-12-23T10:29:40.575Z",
+  "updatedAt": "2026-12-24T10:42:39.881Z",
   "status": "ok",
-  "message": "チャンネル 15 件を確認し、新しい候補 7 件",
+  "message": "チャンネル 15 件を確認し、新しい候補 2 件",
   "searchCalls": 15
  },
  "candidates": [
@@ -23,7 +23,7 @@
    "channelId": "UCZXZQxS3d6NpR-eH_gdDwYA",
    "channelTitle": "Cornell Lab Bird Cams",
    "firstSeenAt": "2026-10-18T08:10:16.053Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -33,7 +33,7 @@
    "channelId": "UCaG0IHN1RMOZ4-U3wDXAkwA",
    "channelTitle": "afarTV",
    "firstSeenAt": "2026-10-18T08:10:16.053Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -463,7 +463,7 @@
    "channelId": "UCQI1rdPytw4jDAjwqXVSgfA",
    "channelTitle": "Explore Panda and Polar Bear Cams",
    "firstSeenAt": "2026-10-22T08:45:47.839Z",
-   "lastSeenAt": "2026-12-18T09:52:02.058Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -473,7 +473,7 @@
    "channelId": "UCQI1rdPytw4jDAjwqXVSgfA",
    "channelTitle": "Explore Panda and Polar Bear Cams",
    "firstSeenAt": "2026-10-22T08:45:47.839Z",
-   "lastSeenAt": "2026-12-18T09:52:02.058Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -483,7 +483,7 @@
    "channelId": "UCQYD2m67h_Y85VD6t3LHcsQ",
    "channelTitle": "PeaceBridgeAuthority",
    "firstSeenAt": "2026-10-22T08:45:47.839Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -493,7 +493,7 @@
    "channelId": "UCQYD2m67h_Y85VD6t3LHcsQ",
    "channelTitle": "PeaceBridgeAuthority",
    "firstSeenAt": "2026-10-22T08:45:47.839Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -503,7 +503,7 @@
    "channelId": "UCQYD2m67h_Y85VD6t3LHcsQ",
    "channelTitle": "PeaceBridgeAuthority",
    "firstSeenAt": "2026-10-22T08:45:47.839Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -513,7 +513,7 @@
    "channelId": "UCQYD2m67h_Y85VD6t3LHcsQ",
    "channelTitle": "PeaceBridgeAuthority",
    "firstSeenAt": "2026-10-22T08:45:47.839Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -523,7 +523,7 @@
    "channelId": "UCQqyZgPh9Lu0w_rmWWBvuNg",
    "channelTitle": "阿里山國家風景區管理處",
    "firstSeenAt": "2026-10-22T08:45:47.839Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -533,7 +533,7 @@
    "channelId": "UCQqyZgPh9Lu0w_rmWWBvuNg",
    "channelTitle": "阿里山國家風景區管理處",
    "firstSeenAt": "2026-10-22T08:45:47.839Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -543,7 +543,7 @@
    "channelId": "UCQqyZgPh9Lu0w_rmWWBvuNg",
    "channelTitle": "阿里山國家風景區管理處",
    "firstSeenAt": "2026-10-22T08:45:47.839Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -553,7 +553,7 @@
    "channelId": "UCRIIrdFTB6jdToXF8KkJQFQ",
    "channelTitle": "テレビ和歌山【公式】",
    "firstSeenAt": "2026-10-22T08:45:47.839Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -573,7 +573,7 @@
    "channelId": "UCS9UBqaUtoIXUhX0J1BnxwQ",
    "channelTitle": "Zoos Victoria",
    "firstSeenAt": "2026-10-22T08:45:47.839Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -583,7 +583,7 @@
    "channelId": "UCS9UBqaUtoIXUhX0J1BnxwQ",
    "channelTitle": "Zoos Victoria",
    "firstSeenAt": "2026-10-22T08:45:47.839Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -593,7 +593,7 @@
    "channelId": "UCSlIi8WXERrJUce_les6V6w",
    "channelTitle": "Ōamaru Penguins",
    "firstSeenAt": "2026-10-22T08:45:47.839Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -603,7 +603,7 @@
    "channelId": "UCUtGnX65osNPQ98Y3-SSgpg",
    "channelTitle": "Explore Northern Lights & Nature Meditation Cams",
    "firstSeenAt": "2026-10-23T08:41:24.166Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -613,7 +613,7 @@
    "channelId": "UCUtGnX65osNPQ98Y3-SSgpg",
    "channelTitle": "Explore Northern Lights & Nature Meditation Cams",
    "firstSeenAt": "2026-10-23T08:41:24.166Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -623,7 +623,7 @@
    "channelId": "UCUtGnX65osNPQ98Y3-SSgpg",
    "channelTitle": "Explore Northern Lights & Nature Meditation Cams",
    "firstSeenAt": "2026-10-23T08:41:24.166Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -633,7 +633,7 @@
    "channelId": "UCUtGnX65osNPQ98Y3-SSgpg",
    "channelTitle": "Explore Northern Lights & Nature Meditation Cams",
    "firstSeenAt": "2026-10-23T08:41:24.166Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -643,7 +643,7 @@
    "channelId": "UCUtGnX65osNPQ98Y3-SSgpg",
    "channelTitle": "Explore Northern Lights & Nature Meditation Cams",
    "firstSeenAt": "2026-10-23T08:41:24.166Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -663,7 +663,7 @@
    "channelId": "UCZXZQxS3d6NpR-eH_gdDwYA",
    "channelTitle": "Cornell Lab Bird Cams",
    "firstSeenAt": "2026-10-23T08:41:24.166Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -673,7 +673,7 @@
    "channelId": "UCZXZQxS3d6NpR-eH_gdDwYA",
    "channelTitle": "Cornell Lab Bird Cams",
    "firstSeenAt": "2026-10-23T08:41:24.166Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -683,7 +683,7 @@
    "channelId": "UCZXZQxS3d6NpR-eH_gdDwYA",
    "channelTitle": "Cornell Lab Bird Cams",
    "firstSeenAt": "2026-10-23T08:41:24.166Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -703,7 +703,7 @@
    "channelId": "UCaG0IHN1RMOZ4-U3wDXAkwA",
    "channelTitle": "afarTV",
    "firstSeenAt": "2026-10-23T08:41:24.166Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -723,7 +723,7 @@
    "channelId": "UCaG0IHN1RMOZ4-U3wDXAkwA",
    "channelTitle": "afarTV",
    "firstSeenAt": "2026-10-23T08:41:24.166Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -733,7 +733,7 @@
    "channelId": "UCaG0IHN1RMOZ4-U3wDXAkwA",
    "channelTitle": "afarTV",
    "firstSeenAt": "2026-10-23T08:41:24.166Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -753,7 +753,7 @@
    "channelId": "UCaG0IHN1RMOZ4-U3wDXAkwA",
    "channelTitle": "afarTV",
    "firstSeenAt": "2026-10-23T08:41:24.166Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -763,7 +763,7 @@
    "channelId": "UCaG0IHN1RMOZ4-U3wDXAkwA",
    "channelTitle": "afarTV",
    "firstSeenAt": "2026-10-23T08:41:24.166Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -783,17 +783,7 @@
    "channelId": "UCaG0IHN1RMOZ4-U3wDXAkwA",
    "channelTitle": "afarTV",
    "firstSeenAt": "2026-10-23T08:41:24.166Z",
-   "lastSeenAt": "2026-11-28T12:00:13.040Z",
-   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
-   "dismissed": false
-  },
-  {
-   "videoId": "LjhN6FZWqi0",
-   "title": "🔴 Live Now: 24/7 Kanlaon Volcano in the Philippines",
-   "channelId": "UCaG0IHN1RMOZ4-U3wDXAkwA",
-   "channelTitle": "afarTV",
-   "firstSeenAt": "2026-10-23T08:41:24.166Z",
-   "lastSeenAt": "2026-11-23T13:16:07.937Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -803,7 +793,7 @@
    "channelId": "UCaG0IHN1RMOZ4-U3wDXAkwA",
    "channelTitle": "afarTV",
    "firstSeenAt": "2026-10-23T08:41:24.166Z",
-   "lastSeenAt": "2026-11-23T13:16:07.937Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -823,7 +813,7 @@
    "channelId": "UCaG0IHN1RMOZ4-U3wDXAkwA",
    "channelTitle": "afarTV",
    "firstSeenAt": "2026-10-23T08:41:24.166Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -843,7 +833,7 @@
    "channelId": "UCaHr0a1x8zmQ1dxanCeuesA",
    "channelTitle": "朝日新聞LIVE",
    "firstSeenAt": "2026-10-23T08:41:24.166Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -853,7 +843,7 @@
    "channelId": "UCaHr0a1x8zmQ1dxanCeuesA",
    "channelTitle": "朝日新聞LIVE",
    "firstSeenAt": "2026-10-23T08:41:24.166Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -863,7 +853,7 @@
    "channelId": "UCaHr0a1x8zmQ1dxanCeuesA",
    "channelTitle": "朝日新聞LIVE",
    "firstSeenAt": "2026-10-23T08:41:24.166Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -873,7 +863,7 @@
    "channelId": "UCaHr0a1x8zmQ1dxanCeuesA",
    "channelTitle": "朝日新聞LIVE",
    "firstSeenAt": "2026-10-23T08:41:24.166Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -883,7 +873,7 @@
    "channelId": "UCaHr0a1x8zmQ1dxanCeuesA",
    "channelTitle": "朝日新聞LIVE",
    "firstSeenAt": "2026-10-23T08:41:24.166Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -893,7 +883,7 @@
    "channelId": "UCaHr0a1x8zmQ1dxanCeuesA",
    "channelTitle": "朝日新聞LIVE",
    "firstSeenAt": "2026-10-23T08:41:24.166Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -903,7 +893,7 @@
    "channelId": "UCaHr0a1x8zmQ1dxanCeuesA",
    "channelTitle": "朝日新聞LIVE",
    "firstSeenAt": "2026-10-23T08:41:24.166Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -913,7 +903,7 @@
    "channelId": "UCaHr0a1x8zmQ1dxanCeuesA",
    "channelTitle": "朝日新聞LIVE",
    "firstSeenAt": "2026-10-23T08:41:24.166Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -933,7 +923,7 @@
    "channelId": "UCaHr0a1x8zmQ1dxanCeuesA",
    "channelTitle": "朝日新聞LIVE",
    "firstSeenAt": "2026-10-23T08:41:24.166Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -1138,16 +1128,6 @@
    "dismissed": false
   },
   {
-   "videoId": "WEl_I5vmuSs",
-   "title": "Rio de Janeiro Cam - Copacabana Posto 3",
-   "channelId": "UChWGYkK0I8U83C0FxAxWy4w",
-   "channelTitle": "Homes in Rio",
-   "firstSeenAt": "2026-10-23T08:41:24.166Z",
-   "lastSeenAt": "2026-11-23T13:16:07.937Z",
-   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
-   "dismissed": false
-  },
-  {
    "videoId": "DsNtwGJXTTs",
    "title": "Africam Tau powered by EXPLORE.org",
    "channelId": "UCiGOIXjFqy5_mUNxQNOMfHw",
@@ -1214,56 +1194,6 @@
    "channelTitle": "Explore Africa",
    "firstSeenAt": "2026-10-23T08:41:24.166Z",
    "lastSeenAt": "2026-12-20T09:35:08.570Z",
-   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
-   "dismissed": false
-  },
-  {
-   "videoId": "V4O5VM_UL9A",
-   "title": "LIVE PEMANTAUAN CCTV LALULINTAS SIMPANG 3 SIYONO",
-   "channelId": "UCkEiJMkX7n3rZpZ2PDVc3Ow",
-   "channelTitle": "Kominfo Gunungkidul",
-   "firstSeenAt": "2026-10-24T08:16:22.282Z",
-   "lastSeenAt": "2026-11-23T13:16:07.937Z",
-   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
-   "dismissed": false
-  },
-  {
-   "videoId": "PV3CiIZsvMo",
-   "title": "LIVE PEMANTAUAN CCTV LALULINTAS PUSKESWAN PUTAT",
-   "channelId": "UCkEiJMkX7n3rZpZ2PDVc3Ow",
-   "channelTitle": "Kominfo Gunungkidul",
-   "firstSeenAt": "2026-10-24T08:16:22.282Z",
-   "lastSeenAt": "2026-11-23T13:16:07.937Z",
-   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
-   "dismissed": false
-  },
-  {
-   "videoId": "xXSKmVeK1k0",
-   "title": "LIVE PEMANTAUAN PANTAI SEPANJANG PTZ",
-   "channelId": "UCkEiJMkX7n3rZpZ2PDVc3Ow",
-   "channelTitle": "Kominfo Gunungkidul",
-   "firstSeenAt": "2026-10-24T08:16:22.282Z",
-   "lastSeenAt": "2026-11-23T13:16:07.937Z",
-   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
-   "dismissed": false
-  },
-  {
-   "videoId": "c-gWrOG6_ss",
-   "title": "LIVE PEMANTAUAN CCTV LALULINTAS SMP 2 PATUK BARAT",
-   "channelId": "UCkEiJMkX7n3rZpZ2PDVc3Ow",
-   "channelTitle": "Kominfo Gunungkidul",
-   "firstSeenAt": "2026-10-24T08:16:22.282Z",
-   "lastSeenAt": "2026-11-23T13:16:07.937Z",
-   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
-   "dismissed": false
-  },
-  {
-   "videoId": "H1-tTvlIf-Q",
-   "title": "LIVE PEMANTAUAN CCTV LALULINTAS BPP SEMANU BARAT",
-   "channelId": "UCkEiJMkX7n3rZpZ2PDVc3Ow",
-   "channelTitle": "Kominfo Gunungkidul",
-   "firstSeenAt": "2026-10-24T08:16:22.282Z",
-   "lastSeenAt": "2026-11-23T13:16:07.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2603,7 +2533,7 @@
    "channelId": "UCQqyZgPh9Lu0w_rmWWBvuNg",
    "channelTitle": "阿里山國家風景區管理處",
    "firstSeenAt": "2026-10-27T09:10:42.574Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2613,7 +2543,7 @@
    "channelId": "UCQqyZgPh9Lu0w_rmWWBvuNg",
    "channelTitle": "阿里山國家風景區管理處",
    "firstSeenAt": "2026-10-27T09:10:42.574Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2623,7 +2553,7 @@
    "channelId": "UCQqyZgPh9Lu0w_rmWWBvuNg",
    "channelTitle": "阿里山國家風景區管理處",
    "firstSeenAt": "2026-10-27T09:10:42.574Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2633,7 +2563,7 @@
    "channelId": "UCaG0IHN1RMOZ4-U3wDXAkwA",
    "channelTitle": "afarTV",
    "firstSeenAt": "2026-10-28T09:52:03.158Z",
-   "lastSeenAt": "2026-12-09T17:02:07.626Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2663,7 +2593,7 @@
    "channelId": "UCZXZQxS3d6NpR-eH_gdDwYA",
    "channelTitle": "Cornell Lab Bird Cams",
    "firstSeenAt": "2026-11-02T11:27:07.969Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2733,7 +2663,7 @@
    "channelId": "UCaG0IHN1RMOZ4-U3wDXAkwA",
    "channelTitle": "afarTV",
    "firstSeenAt": "2026-11-07T10:28:08.367Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2743,7 +2673,7 @@
    "channelId": "UCaG0IHN1RMOZ4-U3wDXAkwA",
    "channelTitle": "afarTV",
    "firstSeenAt": "2026-11-07T10:28:08.367Z",
-   "lastSeenAt": "2026-11-28T12:00:13.040Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2753,7 +2683,7 @@
    "channelId": "UCaG0IHN1RMOZ4-U3wDXAkwA",
    "channelTitle": "afarTV",
    "firstSeenAt": "2026-11-07T10:28:08.367Z",
-   "lastSeenAt": "2026-11-28T12:00:13.040Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2763,7 +2693,7 @@
    "channelId": "UCaG0IHN1RMOZ4-U3wDXAkwA",
    "channelTitle": "afarTV",
    "firstSeenAt": "2026-11-07T10:28:08.367Z",
-   "lastSeenAt": "2026-11-28T12:00:13.040Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2783,17 +2713,7 @@
    "channelId": "UCaG0IHN1RMOZ4-U3wDXAkwA",
    "channelTitle": "afarTV",
    "firstSeenAt": "2026-11-07T10:28:08.367Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
-   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
-   "dismissed": false
-  },
-  {
-   "videoId": "JUTc9wX7KHY",
-   "title": "LIVE PEMANTAUAN CCTV LALULINTAS SIMPANG TIGA NGAWEN UTARA",
-   "channelId": "UCkEiJMkX7n3rZpZ2PDVc3Ow",
-   "channelTitle": "Kominfo Gunungkidul",
-   "firstSeenAt": "2026-11-08T10:35:42.013Z",
-   "lastSeenAt": "2026-11-23T13:16:07.937Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2883,7 +2803,7 @@
    "channelId": "UCaG0IHN1RMOZ4-U3wDXAkwA",
    "channelTitle": "afarTV",
    "firstSeenAt": "2026-11-12T11:30:33.788Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -3003,7 +2923,7 @@
    "channelId": "UCWh93l9snW90iP2ybPHikAg",
    "channelTitle": "Djuma Cam",
    "firstSeenAt": "2026-11-17T12:06:29.484Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -3023,7 +2943,7 @@
    "channelId": "UCaG0IHN1RMOZ4-U3wDXAkwA",
    "channelTitle": "afarTV",
    "firstSeenAt": "2026-11-17T12:06:29.484Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -3133,7 +3053,7 @@
    "channelId": "UCUtGnX65osNPQ98Y3-SSgpg",
    "channelTitle": "Explore Northern Lights & Nature Meditation Cams",
    "firstSeenAt": "2026-11-22T11:41:15.840Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -3173,57 +3093,7 @@
    "channelId": "UCaG0IHN1RMOZ4-U3wDXAkwA",
    "channelTitle": "afarTV",
    "firstSeenAt": "2026-11-23T13:16:07.937Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
-   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
-   "dismissed": false
-  },
-  {
-   "videoId": "Js-OKFa6ifs",
-   "title": "LIVE PEMANTAUAN CCTV LALULINTAS SD PUCUNG",
-   "channelId": "UCkEiJMkX7n3rZpZ2PDVc3Ow",
-   "channelTitle": "Kominfo Gunungkidul",
-   "firstSeenAt": "2026-11-23T13:16:07.937Z",
-   "lastSeenAt": "2026-11-23T13:16:07.937Z",
-   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
-   "dismissed": false
-  },
-  {
-   "videoId": "Zl3FfKTHmFM",
-   "title": "LIVE PEMANTAUAN CCTV LALULINTAS SIMPANG EMPAT PATUK",
-   "channelId": "UCkEiJMkX7n3rZpZ2PDVc3Ow",
-   "channelTitle": "Kominfo Gunungkidul",
-   "firstSeenAt": "2026-11-23T13:16:07.937Z",
-   "lastSeenAt": "2026-11-23T13:16:07.937Z",
-   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
-   "dismissed": false
-  },
-  {
-   "videoId": "RsPsUMd7Wu4",
-   "title": "LIVE PEMANTAUAN CCTV LALULINTAS PASAR ARGOSARI",
-   "channelId": "UCkEiJMkX7n3rZpZ2PDVc3Ow",
-   "channelTitle": "Kominfo Gunungkidul",
-   "firstSeenAt": "2026-11-23T13:16:07.937Z",
-   "lastSeenAt": "2026-11-23T13:16:07.937Z",
-   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
-   "dismissed": false
-  },
-  {
-   "videoId": "wH-jDNXLDAI",
-   "title": "LIVE PEMANTAUAN CCTV LALULINTAS KALURAHAN NGLANGGERAN 1",
-   "channelId": "UCkEiJMkX7n3rZpZ2PDVc3Ow",
-   "channelTitle": "Kominfo Gunungkidul",
-   "firstSeenAt": "2026-11-23T13:16:07.937Z",
-   "lastSeenAt": "2026-11-23T13:16:07.937Z",
-   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
-   "dismissed": false
-  },
-  {
-   "videoId": "ROls4SLDOKc",
-   "title": "LIVE PEMANTAUAN CCTV LALULINTAS KELURAHAN REJOSARI",
-   "channelId": "UCkEiJMkX7n3rZpZ2PDVc3Ow",
-   "channelTitle": "Kominfo Gunungkidul",
-   "firstSeenAt": "2026-11-23T13:16:07.937Z",
-   "lastSeenAt": "2026-11-23T13:16:07.937Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -3603,7 +3473,7 @@
    "channelId": "UCaG0IHN1RMOZ4-U3wDXAkwA",
    "channelTitle": "afarTV",
    "firstSeenAt": "2026-12-04T04:35:12.677Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -3613,7 +3483,7 @@
    "channelId": "UCaG0IHN1RMOZ4-U3wDXAkwA",
    "channelTitle": "afarTV",
    "firstSeenAt": "2026-12-04T04:35:12.677Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -4053,7 +3923,7 @@
    "channelId": "UCaG0IHN1RMOZ4-U3wDXAkwA",
    "channelTitle": "afarTV",
    "firstSeenAt": "2026-12-14T19:42:09.163Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -4193,7 +4063,7 @@
    "channelId": "UCaG0IHN1RMOZ4-U3wDXAkwA",
    "channelTitle": "afarTV",
    "firstSeenAt": "2026-12-19T09:27:27.333Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -4386,7 +4256,27 @@
    "lastSeenAt": "2026-12-23T10:29:40.575Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
+  },
+  {
+   "videoId": "dYSUVc431YU",
+   "title": "Otago Shag Colony , Sumpter Wharf Ōamaru",
+   "channelId": "UCSlIi8WXERrJUce_les6V6w",
+   "channelTitle": "Ōamaru Penguins",
+   "firstSeenAt": "2026-12-24T10:42:39.881Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
+   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
+   "dismissed": false
+  },
+  {
+   "videoId": "bi1kFlMSZr4",
+   "title": "🔴 LIVE 4K: Earthquake Monitor 🌎 | Worldwide Earthquakes in Real Time 24/7",
+   "channelId": "UCaG0IHN1RMOZ4-U3wDXAkwA",
+   "channelTitle": "afarTV",
+   "firstSeenAt": "2026-12-24T10:42:39.881Z",
+   "lastSeenAt": "2026-12-24T10:42:39.881Z",
+   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
+   "dismissed": false
   }
  ],
- "channelCursor": 34
+ "channelCursor": 49
 }
