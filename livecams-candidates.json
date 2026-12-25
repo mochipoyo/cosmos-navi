@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "meta": {
-  "updatedAt": "2026-12-24T10:42:39.881Z",
+  "updatedAt": "2026-12-25T10:50:43.439Z",
   "status": "ok",
   "message": "チャンネル 15 件を確認し、新しい候補 2 件",
   "searchCalls": 15
@@ -53,7 +53,7 @@
    "channelId": "UCcGI_kXwKl_QhyW9jK_8gIA",
    "channelTitle": "Flightradar24",
    "firstSeenAt": "2026-10-18T08:10:16.053Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-25T10:50:43.439Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -63,7 +63,7 @@
    "channelId": "UCcGI_kXwKl_QhyW9jK_8gIA",
    "channelTitle": "Flightradar24",
    "firstSeenAt": "2026-10-18T08:10:16.053Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-25T10:50:43.439Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -933,7 +933,7 @@
    "channelId": "UCbn5eHDjwmPC2K9RG8P0i_A",
    "channelTitle": "草津町公式YouTubeチャンネル",
    "firstSeenAt": "2026-10-23T08:41:24.166Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-25T10:50:43.439Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -943,7 +943,7 @@
    "channelId": "UCbn5eHDjwmPC2K9RG8P0i_A",
    "channelTitle": "草津町公式YouTubeチャンネル",
    "firstSeenAt": "2026-10-23T08:41:24.166Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-25T10:50:43.439Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -953,7 +953,7 @@
    "channelId": "UCbn5eHDjwmPC2K9RG8P0i_A",
    "channelTitle": "草津町公式YouTubeチャンネル",
    "firstSeenAt": "2026-10-23T08:41:24.166Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-25T10:50:43.439Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -963,7 +963,7 @@
    "channelId": "UCbn5eHDjwmPC2K9RG8P0i_A",
    "channelTitle": "草津町公式YouTubeチャンネル",
    "firstSeenAt": "2026-10-23T08:41:24.166Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-25T10:50:43.439Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -973,7 +973,7 @@
    "channelId": "UCbn5eHDjwmPC2K9RG8P0i_A",
    "channelTitle": "草津町公式YouTubeチャンネル",
    "firstSeenAt": "2026-10-23T08:41:24.166Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-25T10:50:43.439Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -983,7 +983,7 @@
    "channelId": "UCbn5eHDjwmPC2K9RG8P0i_A",
    "channelTitle": "草津町公式YouTubeチャンネル",
    "firstSeenAt": "2026-10-23T08:41:24.166Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-25T10:50:43.439Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -993,7 +993,7 @@
    "channelId": "UCbn5eHDjwmPC2K9RG8P0i_A",
    "channelTitle": "草津町公式YouTubeチャンネル",
    "firstSeenAt": "2026-10-23T08:41:24.166Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-25T10:50:43.439Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -1003,7 +1003,7 @@
    "channelId": "UCbn5eHDjwmPC2K9RG8P0i_A",
    "channelTitle": "草津町公式YouTubeチャンネル",
    "firstSeenAt": "2026-10-23T08:41:24.166Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-25T10:50:43.439Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -1023,7 +1023,7 @@
    "channelId": "UCbn5eHDjwmPC2K9RG8P0i_A",
    "channelTitle": "草津町公式YouTubeチャンネル",
    "firstSeenAt": "2026-10-23T08:41:24.166Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-25T10:50:43.439Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -1033,7 +1033,7 @@
    "channelId": "UCbn5eHDjwmPC2K9RG8P0i_A",
    "channelTitle": "草津町公式YouTubeチャンネル",
    "firstSeenAt": "2026-10-23T08:41:24.166Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-25T10:50:43.439Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -1043,7 +1043,7 @@
    "channelId": "UCbn5eHDjwmPC2K9RG8P0i_A",
    "channelTitle": "草津町公式YouTubeチャンネル",
    "firstSeenAt": "2026-10-23T08:41:24.166Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-25T10:50:43.439Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -1053,7 +1053,7 @@
    "channelId": "UCbn5eHDjwmPC2K9RG8P0i_A",
    "channelTitle": "草津町公式YouTubeチャンネル",
    "firstSeenAt": "2026-10-23T08:41:24.166Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-25T10:50:43.439Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -1073,7 +1073,7 @@
    "channelId": "UCcGI_kXwKl_QhyW9jK_8gIA",
    "channelTitle": "Flightradar24",
    "firstSeenAt": "2026-10-23T08:41:24.166Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-25T10:50:43.439Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -1093,7 +1093,7 @@
    "channelId": "UCcGI_kXwKl_QhyW9jK_8gIA",
    "channelTitle": "Flightradar24",
    "firstSeenAt": "2026-10-23T08:41:24.166Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-25T10:50:43.439Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -1103,7 +1103,7 @@
    "channelId": "UCeXH8GZyV3sVqAr45AvupOA",
    "channelTitle": "USGS",
    "firstSeenAt": "2026-10-23T08:41:24.166Z",
-   "lastSeenAt": "2026-12-20T09:35:08.570Z",
+   "lastSeenAt": "2026-12-25T10:50:43.439Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -1123,7 +1123,7 @@
    "channelId": "UChWGYkK0I8U83C0FxAxWy4w",
    "channelTitle": "Homes in Rio",
    "firstSeenAt": "2026-10-23T08:41:24.166Z",
-   "lastSeenAt": "2026-12-20T09:35:08.570Z",
+   "lastSeenAt": "2026-12-25T10:50:43.439Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -1133,7 +1133,7 @@
    "channelId": "UCiGOIXjFqy5_mUNxQNOMfHw",
    "channelTitle": "Explore Africa",
    "firstSeenAt": "2026-10-23T08:41:24.166Z",
-   "lastSeenAt": "2026-12-20T09:35:08.570Z",
+   "lastSeenAt": "2026-12-25T10:50:43.439Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -1143,7 +1143,7 @@
    "channelId": "UCiGOIXjFqy5_mUNxQNOMfHw",
    "channelTitle": "Explore Africa",
    "firstSeenAt": "2026-10-23T08:41:24.166Z",
-   "lastSeenAt": "2026-12-20T09:35:08.570Z",
+   "lastSeenAt": "2026-12-25T10:50:43.439Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -1153,7 +1153,7 @@
    "channelId": "UCiGOIXjFqy5_mUNxQNOMfHw",
    "channelTitle": "Explore Africa",
    "firstSeenAt": "2026-10-23T08:41:24.166Z",
-   "lastSeenAt": "2026-12-20T09:35:08.570Z",
+   "lastSeenAt": "2026-12-25T10:50:43.439Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -1163,7 +1163,7 @@
    "channelId": "UCiGOIXjFqy5_mUNxQNOMfHw",
    "channelTitle": "Explore Africa",
    "firstSeenAt": "2026-10-23T08:41:24.166Z",
-   "lastSeenAt": "2026-12-20T09:35:08.570Z",
+   "lastSeenAt": "2026-12-25T10:50:43.439Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -1173,7 +1173,7 @@
    "channelId": "UCiGOIXjFqy5_mUNxQNOMfHw",
    "channelTitle": "Explore Africa",
    "firstSeenAt": "2026-10-23T08:41:24.166Z",
-   "lastSeenAt": "2026-12-20T09:35:08.570Z",
+   "lastSeenAt": "2026-12-25T10:50:43.439Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -1183,7 +1183,7 @@
    "channelId": "UCiGOIXjFqy5_mUNxQNOMfHw",
    "channelTitle": "Explore Africa",
    "firstSeenAt": "2026-10-23T08:41:24.166Z",
-   "lastSeenAt": "2026-12-20T09:35:08.570Z",
+   "lastSeenAt": "2026-12-25T10:50:43.439Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -1193,7 +1193,7 @@
    "channelId": "UCiGOIXjFqy5_mUNxQNOMfHw",
    "channelTitle": "Explore Africa",
    "firstSeenAt": "2026-10-23T08:41:24.166Z",
-   "lastSeenAt": "2026-12-20T09:35:08.570Z",
+   "lastSeenAt": "2026-12-25T10:50:43.439Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -1203,7 +1203,7 @@
    "channelId": "UCkUdb6wh-TE9MK7Q2VTE5-A",
    "channelTitle": "静岡市さった峠 ライブカメラ",
    "firstSeenAt": "2026-10-24T08:16:22.282Z",
-   "lastSeenAt": "2026-12-20T09:35:08.570Z",
+   "lastSeenAt": "2026-12-25T10:50:43.439Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -1213,7 +1213,7 @@
    "channelId": "UCnM5iMGiKsZg-iOlIO2ZkdQ",
    "channelTitle": "Monterey Bay Aquarium",
    "firstSeenAt": "2026-10-24T08:16:22.282Z",
-   "lastSeenAt": "2026-12-20T09:35:08.570Z",
+   "lastSeenAt": "2026-12-25T10:50:43.439Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -1223,7 +1223,7 @@
    "channelId": "UCnM5iMGiKsZg-iOlIO2ZkdQ",
    "channelTitle": "Monterey Bay Aquarium",
    "firstSeenAt": "2026-10-24T08:16:22.282Z",
-   "lastSeenAt": "2026-12-20T09:35:08.570Z",
+   "lastSeenAt": "2026-12-25T10:50:43.439Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -1233,7 +1233,7 @@
    "channelId": "UCnM5iMGiKsZg-iOlIO2ZkdQ",
    "channelTitle": "Monterey Bay Aquarium",
    "firstSeenAt": "2026-10-24T08:16:22.282Z",
-   "lastSeenAt": "2026-12-20T09:35:08.570Z",
+   "lastSeenAt": "2026-12-25T10:50:43.439Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -1243,7 +1243,7 @@
    "channelId": "UCnM5iMGiKsZg-iOlIO2ZkdQ",
    "channelTitle": "Monterey Bay Aquarium",
    "firstSeenAt": "2026-10-24T08:16:22.282Z",
-   "lastSeenAt": "2026-12-20T09:35:08.570Z",
+   "lastSeenAt": "2026-12-25T10:50:43.439Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -1253,7 +1253,7 @@
    "channelId": "UCnM5iMGiKsZg-iOlIO2ZkdQ",
    "channelTitle": "Monterey Bay Aquarium",
    "firstSeenAt": "2026-10-24T08:16:22.282Z",
-   "lastSeenAt": "2026-12-20T09:35:08.570Z",
+   "lastSeenAt": "2026-12-25T10:50:43.439Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -1263,7 +1263,7 @@
    "channelId": "UCnM5iMGiKsZg-iOlIO2ZkdQ",
    "channelTitle": "Monterey Bay Aquarium",
    "firstSeenAt": "2026-10-24T08:16:22.282Z",
-   "lastSeenAt": "2026-12-20T09:35:08.570Z",
+   "lastSeenAt": "2026-12-25T10:50:43.439Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -1273,7 +1273,7 @@
    "channelId": "UCnM5iMGiKsZg-iOlIO2ZkdQ",
    "channelTitle": "Monterey Bay Aquarium",
    "firstSeenAt": "2026-10-24T08:16:22.282Z",
-   "lastSeenAt": "2026-12-20T09:35:08.570Z",
+   "lastSeenAt": "2026-12-25T10:50:43.439Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -1388,16 +1388,6 @@
    "dismissed": false
   },
   {
-   "videoId": "X1ez56Zf6OY",
-   "title": "Lyme Regis Live Cam | Jurassic Coast, Dorset, England",
-   "channelId": "UCspnu6n44ydqafj6nFIw5hw",
-   "channelTitle": "Ozolio Plus",
-   "firstSeenAt": "2026-10-24T08:16:22.282Z",
-   "lastSeenAt": "2026-11-24T13:58:28.319Z",
-   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
-   "dismissed": false
-  },
-  {
    "videoId": "IaN4p1SpLZY",
    "title": "LIVE Myrtle Beach Cam | Grand Shores Resort Oceanfront | South Carolina Cam",
    "channelId": "UCspnu6n44ydqafj6nFIw5hw",
@@ -1444,16 +1434,6 @@
    "channelTitle": "GiGAeyes Live TV",
    "firstSeenAt": "2026-10-24T08:16:22.282Z",
    "lastSeenAt": "2026-12-21T10:55:14.057Z",
-   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
-   "dismissed": false
-  },
-  {
-   "videoId": "udRDI1uDdvQ",
-   "title": "제주도실시간 성산일출봉라이브 Live Cam I &quot;Seongsan Ilchulbong&quot;, Jejudo,korea I SeongsanSunrisePark 济州岛城山日出峰 백색소음",
-   "channelId": "UCsy6UOjk8q7Ajq9yQ7iDAbA",
-   "channelTitle": "GiGAeyes Live TV",
-   "firstSeenAt": "2026-10-24T08:16:22.282Z",
-   "lastSeenAt": "2026-11-24T13:58:28.319Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2733,7 +2713,7 @@
    "channelId": "UCnM5iMGiKsZg-iOlIO2ZkdQ",
    "channelTitle": "Monterey Bay Aquarium",
    "firstSeenAt": "2026-11-08T10:35:42.013Z",
-   "lastSeenAt": "2026-12-20T09:35:08.570Z",
+   "lastSeenAt": "2026-12-25T10:50:43.439Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2823,7 +2803,7 @@
    "channelId": "UCd6GEK664CTEWRZda7Fu7Lg",
    "channelTitle": "大阪NEWS【テレビ大阪ニュース】",
    "firstSeenAt": "2026-11-13T11:15:32.326Z",
-   "lastSeenAt": "2026-12-20T09:35:08.570Z",
+   "lastSeenAt": "2026-12-25T10:50:43.439Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2963,17 +2943,7 @@
    "channelId": "UCl27leged0PT2kIrRtrFYKA",
    "channelTitle": "【琉球放送】RBC NEWS",
    "firstSeenAt": "2026-11-18T11:56:58.676Z",
-   "lastSeenAt": "2026-12-20T09:35:08.570Z",
-   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
-   "dismissed": false
-  },
-  {
-   "videoId": "UnCmga_prkQ",
-   "title": "Miami Biscayne Bay Live Cam | Waterfront &amp; Skyline Views, Florida",
-   "channelId": "UCspnu6n44ydqafj6nFIw5hw",
-   "channelTitle": "Ozolio Plus",
-   "firstSeenAt": "2026-11-19T11:54:03.523Z",
-   "lastSeenAt": "2026-11-24T13:58:28.319Z",
+   "lastSeenAt": "2026-12-25T10:50:43.439Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -3094,16 +3064,6 @@
    "channelTitle": "afarTV",
    "firstSeenAt": "2026-11-23T13:16:07.937Z",
    "lastSeenAt": "2026-12-24T10:42:39.881Z",
-   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
-   "dismissed": false
-  },
-  {
-   "videoId": "crL2-5Cw2VI",
-   "title": "La Jolla Beach LIVE Cam | Oceanfront Webcam at Scripps Inn, San Diego, California",
-   "channelId": "UCspnu6n44ydqafj6nFIw5hw",
-   "channelTitle": "Ozolio Plus",
-   "firstSeenAt": "2026-11-24T13:58:28.319Z",
-   "lastSeenAt": "2026-11-24T13:58:28.319Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -3493,7 +3453,7 @@
    "channelId": "UCcGI_kXwKl_QhyW9jK_8gIA",
    "channelTitle": "Flightradar24",
    "firstSeenAt": "2026-12-04T04:35:12.677Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-25T10:50:43.439Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -3503,7 +3463,7 @@
    "channelId": "UCcGI_kXwKl_QhyW9jK_8gIA",
    "channelTitle": "Flightradar24",
    "firstSeenAt": "2026-12-04T04:35:12.677Z",
-   "lastSeenAt": "2026-12-19T09:27:27.333Z",
+   "lastSeenAt": "2026-12-25T10:50:43.439Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -3753,7 +3713,7 @@
    "channelId": "UCeXH8GZyV3sVqAr45AvupOA",
    "channelTitle": "USGS",
    "firstSeenAt": "2026-12-09T17:02:07.626Z",
-   "lastSeenAt": "2026-12-20T09:35:08.570Z",
+   "lastSeenAt": "2026-12-25T10:50:43.439Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -4276,7 +4236,27 @@
    "lastSeenAt": "2026-12-24T10:42:39.881Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
+  },
+  {
+   "videoId": "7dhggwJUANs",
+   "title": "Track Santa with Flightradar24",
+   "channelId": "UCcGI_kXwKl_QhyW9jK_8gIA",
+   "channelTitle": "Flightradar24",
+   "firstSeenAt": "2026-12-25T10:50:43.439Z",
+   "lastSeenAt": "2026-12-25T10:50:43.439Z",
+   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
+   "dismissed": false
+  },
+  {
+   "videoId": "1wHvXwpc1Kk",
+   "title": "Webcam Rio de Janeiro Copacabana Posto 6 - 4k",
+   "channelId": "UChWGYkK0I8U83C0FxAxWy4w",
+   "channelTitle": "Homes in Rio",
+   "firstSeenAt": "2026-12-25T10:50:43.439Z",
+   "lastSeenAt": "2026-12-25T10:50:43.439Z",
+   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
+   "dismissed": false
   }
  ],
- "channelCursor": 49
+ "channelCursor": 64
 }
