@@ -2,75 +2,6 @@
  "schema": 1,
  "entries": [
   {
-   "at": "2026-12-06T21:52:25.724Z",
-   "job": "update-livecams",
-   "ok": true,
-   "fatal": null,
-   "api": "ok",
-   "live": 81,
-   "total": 97,
-   "quota": {
-    "day": "2026-12-06",
-    "used": 12,
-    "search": 13,
-    "limit": 8000,
-    "searchLimit": 70
-   },
-   "ms": 1330
-  },
-  {
-   "at": "2026-12-06T21:52:27.104Z",
-   "job": "check-stills",
-   "ok": true,
-   "fatal": null,
-   "probed": 3065,
-   "sources": {
-    "digitraffic": {
-     "total": 808,
-     "checked": 808,
-     "live": 794,
-     "stale": 14,
-     "offline": 0,
-     "unknown": 0
-    },
-    "drivebc": {
-     "total": 992,
-     "checked": 992,
-     "live": 0,
-     "stale": 0,
-     "offline": 0,
-     "unknown": 992
-    },
-    "hongkong": {
-     "total": 1013,
-     "checked": 1013,
-     "live": 1013,
-     "stale": 0,
-     "offline": 0,
-     "unknown": 0
-    },
-    "nsw": {
-     "total": 252,
-     "checked": 252,
-     "live": 1,
-     "stale": 0,
-     "offline": 0,
-     "unknown": 251
-    }
-   },
-   "ms": 162605
-  },
-  {
-   "at": "2026-12-06T21:55:09.836Z",
-   "job": "validate",
-   "ok": true,
-   "report": {
-    "livecams.json": "OK（97件）",
-    "webcams.json": "OK（3065件）",
-    "webcams-status.json": "OK（3065件）"
-   }
-  },
-  {
    "at": "2026-12-07T03:30:11.103Z",
    "job": "update-livecams",
    "ok": true,
@@ -6893,6 +6824,75 @@
   },
   {
    "at": "2027-01-01T16:44:13.413Z",
+   "job": "validate",
+   "ok": true,
+   "report": {
+    "livecams.json": "OK（97件）",
+    "webcams.json": "OK（3067件）",
+    "webcams-status.json": "OK（3067件）"
+   }
+  },
+  {
+   "at": "2027-01-01T23:36:17.009Z",
+   "job": "update-livecams",
+   "ok": true,
+   "fatal": null,
+   "api": "ok",
+   "live": 83,
+   "total": 97,
+   "quota": {
+    "day": "2027-01-01",
+    "used": 11,
+    "search": 12,
+    "limit": 8000,
+    "searchLimit": 70
+   },
+   "ms": 1513
+  },
+  {
+   "at": "2027-01-01T23:36:18.577Z",
+   "job": "check-stills",
+   "ok": true,
+   "fatal": null,
+   "probed": 3067,
+   "sources": {
+    "digitraffic": {
+     "total": 807,
+     "checked": 807,
+     "live": 792,
+     "stale": 15,
+     "offline": 0,
+     "unknown": 0
+    },
+    "drivebc": {
+     "total": 992,
+     "checked": 992,
+     "live": 0,
+     "stale": 0,
+     "offline": 0,
+     "unknown": 992
+    },
+    "hongkong": {
+     "total": 1015,
+     "checked": 1015,
+     "live": 1015,
+     "stale": 0,
+     "offline": 0,
+     "unknown": 0
+    },
+    "nsw": {
+     "total": 253,
+     "checked": 253,
+     "live": 0,
+     "stale": 1,
+     "offline": 0,
+     "unknown": 252
+    }
+   },
+   "ms": 215913
+  },
+  {
+   "at": "2027-01-01T23:39:54.610Z",
    "job": "validate",
    "ok": true,
    "report": {
