@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "meta": {
-  "updatedAt": "2026-12-31T11:18:04.932Z",
+  "updatedAt": "2027-01-01T11:28:51.221Z",
   "status": "ok",
-  "message": "チャンネル 15 件を確認し、新しい候補 3 件",
+  "message": "チャンネル 15 件を確認し、新しい候補 8 件",
   "searchCalls": 15
  },
  "candidates": [
@@ -63,7 +63,7 @@
    "channelId": "UC5lNakfSdpqXCW214H5sBgQ",
    "channelTitle": "Ozolio Live",
    "firstSeenAt": "2026-10-21T08:43:40.574Z",
-   "lastSeenAt": "2026-12-27T10:31:34.870Z",
+   "lastSeenAt": "2027-01-01T11:28:51.221Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -73,7 +73,7 @@
    "channelId": "UC5lNakfSdpqXCW214H5sBgQ",
    "channelTitle": "Ozolio Live",
    "firstSeenAt": "2026-10-21T08:43:40.574Z",
-   "lastSeenAt": "2026-12-27T10:31:34.870Z",
+   "lastSeenAt": "2027-01-01T11:28:51.221Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -83,7 +83,7 @@
    "channelId": "UC6AG81pAkf6Lbi_1VC5NmPA",
    "channelTitle": "TBS NEWS DIG Powered by JNN",
    "firstSeenAt": "2026-10-21T08:43:40.574Z",
-   "lastSeenAt": "2026-12-27T10:31:34.870Z",
+   "lastSeenAt": "2027-01-01T11:28:51.221Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -1623,7 +1623,7 @@
    "channelId": "UC-2KSeUU5SMCX6XLRD-AEvw",
    "channelTitle": "Explore Live Nature Cams",
    "firstSeenAt": "2026-10-25T08:34:28.574Z",
-   "lastSeenAt": "2026-12-26T10:21:13.700Z",
+   "lastSeenAt": "2027-01-01T11:28:51.221Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -1633,7 +1633,7 @@
    "channelId": "UC-2KSeUU5SMCX6XLRD-AEvw",
    "channelTitle": "Explore Live Nature Cams",
    "firstSeenAt": "2026-10-25T08:34:28.574Z",
-   "lastSeenAt": "2026-12-26T10:21:13.700Z",
+   "lastSeenAt": "2027-01-01T11:28:51.221Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -1643,7 +1643,7 @@
    "channelId": "UC-2KSeUU5SMCX6XLRD-AEvw",
    "channelTitle": "Explore Live Nature Cams",
    "firstSeenAt": "2026-10-25T08:34:28.574Z",
-   "lastSeenAt": "2026-12-26T10:21:13.700Z",
+   "lastSeenAt": "2027-01-01T11:28:51.221Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -1653,7 +1653,7 @@
    "channelId": "UC1tBnbs03VJ34oLD8cmJSVw",
    "channelTitle": "Webcamtaxi",
    "firstSeenAt": "2026-10-25T08:34:28.574Z",
-   "lastSeenAt": "2026-12-27T10:31:34.870Z",
+   "lastSeenAt": "2027-01-01T11:28:51.221Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -1663,7 +1663,7 @@
    "channelId": "UC2lamMZjjT-Qcq-zIx6NrCw",
    "channelTitle": "高雄旅遊網",
    "firstSeenAt": "2026-10-25T08:34:28.574Z",
-   "lastSeenAt": "2026-12-27T10:31:34.870Z",
+   "lastSeenAt": "2027-01-01T11:28:51.221Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -1673,7 +1673,7 @@
    "channelId": "UC2lamMZjjT-Qcq-zIx6NrCw",
    "channelTitle": "高雄旅遊網",
    "firstSeenAt": "2026-10-25T08:34:28.574Z",
-   "lastSeenAt": "2026-12-27T10:31:34.870Z",
+   "lastSeenAt": "2027-01-01T11:28:51.221Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -1743,7 +1743,7 @@
    "channelId": "UC5FiBoG6GcB5QqsiOsGe22A",
    "channelTitle": "東部海岸國家風景區管理處",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-12-27T10:31:34.870Z",
+   "lastSeenAt": "2027-01-01T11:28:51.221Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -1753,7 +1753,7 @@
    "channelId": "UC5FiBoG6GcB5QqsiOsGe22A",
    "channelTitle": "東部海岸國家風景區管理處",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-12-27T10:31:34.870Z",
+   "lastSeenAt": "2027-01-01T11:28:51.221Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -1763,7 +1763,7 @@
    "channelId": "UC5FiBoG6GcB5QqsiOsGe22A",
    "channelTitle": "東部海岸國家風景區管理處",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-12-27T10:31:34.870Z",
+   "lastSeenAt": "2027-01-01T11:28:51.221Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -1773,7 +1773,7 @@
    "channelId": "UC5FiBoG6GcB5QqsiOsGe22A",
    "channelTitle": "東部海岸國家風景區管理處",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-12-27T10:31:34.870Z",
+   "lastSeenAt": "2027-01-01T11:28:51.221Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -1783,7 +1783,7 @@
    "channelId": "UC5FiBoG6GcB5QqsiOsGe22A",
    "channelTitle": "東部海岸國家風景區管理處",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-12-27T10:31:34.870Z",
+   "lastSeenAt": "2027-01-01T11:28:51.221Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -1793,7 +1793,7 @@
    "channelId": "UC5FiBoG6GcB5QqsiOsGe22A",
    "channelTitle": "東部海岸國家風景區管理處",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-12-27T10:31:34.870Z",
+   "lastSeenAt": "2027-01-01T11:28:51.221Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -1803,7 +1803,7 @@
    "channelId": "UC5FiBoG6GcB5QqsiOsGe22A",
    "channelTitle": "東部海岸國家風景區管理處",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-12-27T10:31:34.870Z",
+   "lastSeenAt": "2027-01-01T11:28:51.221Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -1813,7 +1813,7 @@
    "channelId": "UC5FiBoG6GcB5QqsiOsGe22A",
    "channelTitle": "東部海岸國家風景區管理處",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-12-27T10:31:34.870Z",
+   "lastSeenAt": "2027-01-01T11:28:51.221Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -1823,7 +1823,7 @@
    "channelId": "UC5FiBoG6GcB5QqsiOsGe22A",
    "channelTitle": "東部海岸國家風景區管理處",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-12-27T10:31:34.870Z",
+   "lastSeenAt": "2027-01-01T11:28:51.221Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -1833,7 +1833,7 @@
    "channelId": "UC5TM19gnri1482mnGcfUKLw",
    "channelTitle": "ITS akciová společnost",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-12-27T10:31:34.870Z",
+   "lastSeenAt": "2027-01-01T11:28:51.221Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -1843,7 +1843,7 @@
    "channelId": "UC5TM19gnri1482mnGcfUKLw",
    "channelTitle": "ITS akciová společnost",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-12-27T10:31:34.870Z",
+   "lastSeenAt": "2027-01-01T11:28:51.221Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -1853,7 +1853,7 @@
    "channelId": "UC5lNakfSdpqXCW214H5sBgQ",
    "channelTitle": "Ozolio Live",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-12-27T10:31:34.870Z",
+   "lastSeenAt": "2027-01-01T11:28:51.221Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -1863,7 +1863,7 @@
    "channelId": "UC5lNakfSdpqXCW214H5sBgQ",
    "channelTitle": "Ozolio Live",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-12-27T10:31:34.870Z",
+   "lastSeenAt": "2027-01-01T11:28:51.221Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -1873,7 +1873,7 @@
    "channelId": "UC5lNakfSdpqXCW214H5sBgQ",
    "channelTitle": "Ozolio Live",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-12-27T10:31:34.870Z",
+   "lastSeenAt": "2027-01-01T11:28:51.221Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -1893,17 +1893,7 @@
    "channelId": "UC6AG81pAkf6Lbi_1VC5NmPA",
    "channelTitle": "TBS NEWS DIG Powered by JNN",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-12-27T10:31:34.870Z",
-   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
-   "dismissed": false
-  },
-  {
-   "videoId": "P3sGke9M59o",
-   "title": "EarthCam Live: Philadelphia, PA",
-   "channelId": "UC6qrG3W8SMK0jior2olka3g",
-   "channelTitle": "EarthCam",
-   "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-12-01T21:36:15.937Z",
+   "lastSeenAt": "2027-01-01T11:28:51.221Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -1934,16 +1924,6 @@
    "channelTitle": "EarthCam",
    "firstSeenAt": "2026-10-26T09:09:03.827Z",
    "lastSeenAt": "2026-12-27T10:31:34.870Z",
-   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
-   "dismissed": false
-  },
-  {
-   "videoId": "KJuGU7v5oYw",
-   "title": "EarthCam Live: Bellagio Conservatory &amp; Botanical Gardens (Las Vegas, NV)",
-   "channelId": "UC6qrG3W8SMK0jior2olka3g",
-   "channelTitle": "EarthCam",
-   "firstSeenAt": "2026-10-26T09:09:03.827Z",
-   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2463,7 +2443,7 @@
    "channelId": "UC1tBnbs03VJ34oLD8cmJSVw",
    "channelTitle": "Webcamtaxi",
    "firstSeenAt": "2026-11-04T11:14:05.652Z",
-   "lastSeenAt": "2026-12-27T10:31:34.870Z",
+   "lastSeenAt": "2027-01-01T11:28:51.221Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2473,17 +2453,7 @@
    "channelId": "UC5lNakfSdpqXCW214H5sBgQ",
    "channelTitle": "Ozolio Live",
    "firstSeenAt": "2026-11-05T11:12:41.844Z",
-   "lastSeenAt": "2026-12-27T10:31:34.870Z",
-   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
-   "dismissed": false
-  },
-  {
-   "videoId": "WHve7zk9jds",
-   "title": "EarthCam Live:  Spirit Lake, Iowa",
-   "channelId": "UC6qrG3W8SMK0jior2olka3g",
-   "channelTitle": "EarthCam",
-   "firstSeenAt": "2026-11-05T11:12:41.844Z",
-   "lastSeenAt": "2026-12-01T21:36:15.937Z",
+   "lastSeenAt": "2027-01-01T11:28:51.221Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2603,7 +2573,7 @@
    "channelId": "UC-2KSeUU5SMCX6XLRD-AEvw",
    "channelTitle": "Explore Live Nature Cams",
    "firstSeenAt": "2026-11-09T11:50:36.060Z",
-   "lastSeenAt": "2026-12-26T10:21:13.700Z",
+   "lastSeenAt": "2027-01-01T11:28:51.221Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2624,16 +2594,6 @@
    "channelTitle": "EarthCam",
    "firstSeenAt": "2026-11-10T11:25:15.283Z",
    "lastSeenAt": "2026-12-27T10:31:34.870Z",
-   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
-   "dismissed": false
-  },
-  {
-   "videoId": "Syl86r2ChtM",
-   "title": "EarthCamTV 3 Live:  Trending Cams",
-   "channelId": "UC6qrG3W8SMK0jior2olka3g",
-   "channelTitle": "EarthCam",
-   "firstSeenAt": "2026-11-10T11:25:15.283Z",
-   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2783,7 +2743,7 @@
    "channelId": "UC-2KSeUU5SMCX6XLRD-AEvw",
    "channelTitle": "Explore Live Nature Cams",
    "firstSeenAt": "2026-11-19T11:54:03.523Z",
-   "lastSeenAt": "2026-12-26T10:21:13.700Z",
+   "lastSeenAt": "2027-01-01T11:28:51.221Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2803,7 +2763,7 @@
    "channelId": "UC2lamMZjjT-Qcq-zIx6NrCw",
    "channelTitle": "高雄旅遊網",
    "firstSeenAt": "2026-11-20T11:55:36.917Z",
-   "lastSeenAt": "2026-12-27T10:31:34.870Z",
+   "lastSeenAt": "2027-01-01T11:28:51.221Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2813,7 +2773,7 @@
    "channelId": "UC2lamMZjjT-Qcq-zIx6NrCw",
    "channelTitle": "高雄旅遊網",
    "firstSeenAt": "2026-11-20T11:55:36.917Z",
-   "lastSeenAt": "2026-12-27T10:31:34.870Z",
+   "lastSeenAt": "2027-01-01T11:28:51.221Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2823,7 +2783,7 @@
    "channelId": "UC5lNakfSdpqXCW214H5sBgQ",
    "channelTitle": "Ozolio Live",
    "firstSeenAt": "2026-11-20T11:55:36.917Z",
-   "lastSeenAt": "2026-12-27T10:31:34.870Z",
+   "lastSeenAt": "2027-01-01T11:28:51.221Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2833,17 +2793,7 @@
    "channelId": "UC5lNakfSdpqXCW214H5sBgQ",
    "channelTitle": "Ozolio Live",
    "firstSeenAt": "2026-11-20T11:55:36.917Z",
-   "lastSeenAt": "2026-12-27T10:31:34.870Z",
-   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
-   "dismissed": false
-  },
-  {
-   "videoId": "W9ghgZD6Ugw",
-   "title": "EarthCam Live:  Chicago Skydeck Cam (Chicago, IL)",
-   "channelId": "UC6qrG3W8SMK0jior2olka3g",
-   "channelTitle": "EarthCam",
-   "firstSeenAt": "2026-11-21T11:26:28.736Z",
-   "lastSeenAt": "2026-12-01T21:36:15.937Z",
+   "lastSeenAt": "2027-01-01T11:28:51.221Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2923,7 +2873,7 @@
    "channelId": "UC1tBnbs03VJ34oLD8cmJSVw",
    "channelTitle": "Webcamtaxi",
    "firstSeenAt": "2026-11-25T13:12:47.863Z",
-   "lastSeenAt": "2026-12-27T10:31:34.870Z",
+   "lastSeenAt": "2027-01-01T11:28:51.221Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -2943,17 +2893,7 @@
    "channelId": "UC5lNakfSdpqXCW214H5sBgQ",
    "channelTitle": "Ozolio Live",
    "firstSeenAt": "2026-11-25T13:12:47.863Z",
-   "lastSeenAt": "2026-12-27T10:31:34.870Z",
-   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
-   "dismissed": false
-  },
-  {
-   "videoId": "b0_xx0YRq3E",
-   "title": "EarthCam Live:  Lincoln Harbor (New York City)",
-   "channelId": "UC6qrG3W8SMK0jior2olka3g",
-   "channelTitle": "EarthCam",
-   "firstSeenAt": "2026-11-26T12:53:09.025Z",
-   "lastSeenAt": "2026-12-01T21:36:15.937Z",
+   "lastSeenAt": "2027-01-01T11:28:51.221Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -3023,17 +2963,7 @@
    "channelId": "UC5lNakfSdpqXCW214H5sBgQ",
    "channelTitle": "Ozolio Live",
    "firstSeenAt": "2026-12-01T21:36:15.937Z",
-   "lastSeenAt": "2026-12-27T10:31:34.870Z",
-   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
-   "dismissed": false
-  },
-  {
-   "videoId": "vRq0pgtC0fQ",
-   "title": "【ニュースライブ】朝のニュース（Japan News Digest Live）最新情報など（12月2日）｜TBS NEWS DIG",
-   "channelId": "UC6AG81pAkf6Lbi_1VC5NmPA",
-   "channelTitle": "TBS NEWS DIG Powered by JNN",
-   "firstSeenAt": "2026-12-01T21:36:15.937Z",
-   "lastSeenAt": "2026-12-01T21:36:15.937Z",
+   "lastSeenAt": "2027-01-01T11:28:51.221Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -3074,16 +3004,6 @@
    "channelTitle": "EarthCam",
    "firstSeenAt": "2026-12-01T21:36:15.937Z",
    "lastSeenAt": "2026-12-27T10:31:34.870Z",
-   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
-   "dismissed": false
-  },
-  {
-   "videoId": "PJnUsRA4HLQ",
-   "title": "EarthCam Live:  Port of Los Angeles - San Pedro (Los Angeles, CA)",
-   "channelId": "UC6qrG3W8SMK0jior2olka3g",
-   "channelTitle": "EarthCam",
-   "firstSeenAt": "2026-12-01T21:36:15.937Z",
-   "lastSeenAt": "2026-12-01T21:36:15.937Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -3513,7 +3433,7 @@
    "channelId": "UC1tBnbs03VJ34oLD8cmJSVw",
    "channelTitle": "Webcamtaxi",
    "firstSeenAt": "2026-12-11T19:52:57.600Z",
-   "lastSeenAt": "2026-12-27T10:31:34.870Z",
+   "lastSeenAt": "2027-01-01T11:28:51.221Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -3523,7 +3443,7 @@
    "channelId": "UC6AG81pAkf6Lbi_1VC5NmPA",
    "channelTitle": "TBS NEWS DIG Powered by JNN",
    "firstSeenAt": "2026-12-12T18:35:29.656Z",
-   "lastSeenAt": "2026-12-27T10:31:34.870Z",
+   "lastSeenAt": "2027-01-01T11:28:51.221Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -3693,7 +3613,7 @@
    "channelId": "UC1tBnbs03VJ34oLD8cmJSVw",
    "channelTitle": "Webcamtaxi",
    "firstSeenAt": "2026-12-16T14:37:39.488Z",
-   "lastSeenAt": "2026-12-27T10:31:34.870Z",
+   "lastSeenAt": "2027-01-01T11:28:51.221Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -3843,7 +3763,7 @@
    "channelId": "UC2lamMZjjT-Qcq-zIx6NrCw",
    "channelTitle": "高雄旅遊網",
    "firstSeenAt": "2026-12-22T10:30:46.260Z",
-   "lastSeenAt": "2026-12-27T10:31:34.870Z",
+   "lastSeenAt": "2027-01-01T11:28:51.221Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -4053,7 +3973,7 @@
    "channelId": "UC1tBnbs03VJ34oLD8cmJSVw",
    "channelTitle": "Webcamtaxi",
    "firstSeenAt": "2026-12-27T10:31:34.870Z",
-   "lastSeenAt": "2026-12-27T10:31:34.870Z",
+   "lastSeenAt": "2027-01-01T11:28:51.221Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
   },
@@ -4236,7 +4156,87 @@
    "lastSeenAt": "2026-12-31T11:18:04.932Z",
    "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
    "dismissed": false
+  },
+  {
+   "videoId": "rzv0A1mSH84",
+   "title": "LIVE Porto Webcam Ribeira and Vila Nova de Gaia – Oporto, Portugal",
+   "channelId": "UC1tBnbs03VJ34oLD8cmJSVw",
+   "channelTitle": "Webcamtaxi",
+   "firstSeenAt": "2027-01-01T11:28:51.221Z",
+   "lastSeenAt": "2027-01-01T11:28:51.221Z",
+   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
+   "dismissed": false
+  },
+  {
+   "videoId": "YqDj8PB5ds8",
+   "title": "WebCam.NL | hotelletjedeveerman.nl | live ultraHD PTZ camera, Vlieland. (4K)",
+   "channelId": "UC3Bo0LNAeN_g5U4NJQDnL-w",
+   "channelTitle": "WebCam NL",
+   "firstSeenAt": "2027-01-01T11:28:51.221Z",
+   "lastSeenAt": "2027-01-01T11:28:51.221Z",
+   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
+   "dismissed": false
+  },
+  {
+   "videoId": "ij0PvAq-sCI",
+   "title": "WebCam.NL | dezaanseschans.nl | live ultraHD Pan Tilt Zoom camera Zaanse Schans.",
+   "channelId": "UC3Bo0LNAeN_g5U4NJQDnL-w",
+   "channelTitle": "WebCam NL",
+   "firstSeenAt": "2027-01-01T11:28:51.221Z",
+   "lastSeenAt": "2027-01-01T11:28:51.221Z",
+   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
+   "dismissed": false
+  },
+  {
+   "videoId": "gxQ05xIjU3c",
+   "title": "HARTBEACH.NL | ultraHD Pan Tilt Zoom camera | Scheveningen. (4K)",
+   "channelId": "UC3Bo0LNAeN_g5U4NJQDnL-w",
+   "channelTitle": "WebCam NL",
+   "firstSeenAt": "2027-01-01T11:28:51.221Z",
+   "lastSeenAt": "2027-01-01T11:28:51.221Z",
+   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
+   "dismissed": false
+  },
+  {
+   "videoId": "xw-NJK-389I",
+   "title": "aanzeeoostvoorne.nl/webcam/ live ultraHD PTZ camera, Oostvoorne. (4K)",
+   "channelId": "UC3Bo0LNAeN_g5U4NJQDnL-w",
+   "channelTitle": "WebCam NL",
+   "firstSeenAt": "2027-01-01T11:28:51.221Z",
+   "lastSeenAt": "2027-01-01T11:28:51.221Z",
+   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
+   "dismissed": false
+  },
+  {
+   "videoId": "OgATXjDD93I",
+   "title": "Deining.NL | Live FULL HD PTZ camera - Castricum aan Zee. (NL)",
+   "channelId": "UC3Bo0LNAeN_g5U4NJQDnL-w",
+   "channelTitle": "WebCam NL",
+   "firstSeenAt": "2027-01-01T11:28:51.221Z",
+   "lastSeenAt": "2027-01-01T11:28:51.221Z",
+   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
+   "dismissed": false
+  },
+  {
+   "videoId": "3KKEYhDU7sI",
+   "title": "【アメリカがキューバ攻撃】トランプ氏 カストロ家はキューバを「離れることになる」/キューバ大統領「降伏は決してしない」/アメリカ国内では反対の声大きく【ニュースライブ】",
+   "channelId": "UC6AG81pAkf6Lbi_1VC5NmPA",
+   "channelTitle": "TBS NEWS DIG Powered by JNN",
+   "firstSeenAt": "2027-01-01T11:28:51.221Z",
+   "lastSeenAt": "2027-01-01T11:28:51.221Z",
+   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
+   "dismissed": false
+  },
+  {
+   "videoId": "9gAuCk78xR4",
+   "title": "【ニュースライブ】夜のニュース（Japan News Digest Live）最新情報など（1月1日）｜TBS NEWS DIG",
+   "channelId": "UC6AG81pAkf6Lbi_1VC5NmPA",
+   "channelTitle": "TBS NEWS DIG Powered by JNN",
+   "firstSeenAt": "2027-01-01T11:28:51.221Z",
+   "lastSeenAt": "2027-01-01T11:28:51.221Z",
+   "note": "位置が確認できないため自動登録していません。場所を確認できたら livecams.json に追加してください",
+   "dismissed": false
   }
  ],
- "channelCursor": 0
+ "channelCursor": 15
 }
